@@ -1,0 +1,1641 @@
+{
+ "part": "agent",
+ "split": "test",
+ "model": "qwen2.5:7b-instruct",
+ "embed_model": "nomic-embed-text",
+ "run_at": "2026-12-23T18:48:24-0800",
+ "seconds": 1471.8,
+ "summary": {
+  "n": 30,
+  "correct": 29,
+  "wrong": 0,
+  "declined": 1,
+  "wrong_and_shown_as_supported": 0,
+  "correct_but_flagged": 7,
+  "claims": 29,
+  "claims_marked_supported": 22,
+  "questions_with_source_errors": 0,
+  "mean_tokens": 2022,
+  "mean_model_seconds": 22.8,
+  "api_fee_usd": 0.0
+ },
+ "rows": [
+  {
+   "id": 11,
+   "question": "Who discovered Neptune's moon Triton?",
+   "claims": [
+    {
+     "text": "Triton was discovered by William Lassell on October 10, 1846.",
+     "sources": [
+      1,
+      3,
+      5
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "Triton was discovered by British astronomer William Lassell on October 10, 1846, just 17 days after the discovery of Neptune."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 1972,
+    "completion_tokens": 128,
+    "model_seconds": 27.86,
+    "api_fee_usd": 0.0,
+    "total_seconds": 54.34,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Triton (moon)",
+     "revision 1390461196"
+    ],
+    [
+     "Triton (moon)",
+     "revision 1390461196"
+    ],
+    [
+     "Moons of Neptune",
+     "revision 1392934494"
+    ],
+    [
+     "Moons of Neptune",
+     "revision 1392934494"
+    ],
+    [
+     "Moons of Neptune",
+     "revision 1392934494"
+    ],
+    [
+     "Triton (moon)",
+     "revision 1390461196"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 12,
+   "question": "In what year did the Erie Canal open along its full length?",
+   "claims": [
+    {
+     "text": "The Erie Canal opened along its full length in 1825.",
+     "sources": [
+      1,
+      4
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "The canal saw quick success upon opening on October 26, 1825, with toll revenue covering the state's construction debt within the first year of operation."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 1806,
+    "completion_tokens": 116,
+    "model_seconds": 25.79,
+    "api_fee_usd": 0.0,
+    "total_seconds": 54.34,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Erie Canal",
+     "revision 1392083116"
+    ],
+    [
+     "Erie Canal",
+     "revision 1392083116"
+    ],
+    [
+     "Erie Canal",
+     "revision 1392083116"
+    ],
+    [
+     "Erie Canal",
+     "revision 1392083116"
+    ],
+    [
+     "Erie Canal",
+     "revision 1392083116"
+    ],
+    [
+     "Erie Canal",
+     "revision 1392083116"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 13,
+   "question": "In what year was the Treaty of Tordesillas signed?",
+   "claims": [
+    {
+     "text": "The Treaty of Tordesillas was signed in 1494.",
+     "sources": [
+      2,
+      3,
+      5
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "In response to earlier vague bulls issued by the popes to formalize the Portuguese expansion into Africa and the Spanish claims on the Americas, Portugal and Castile signed the Treaty of Tordesillas between themselves in 1494, agreeing to respect each anothers' monopolies in the newly discovered areas."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 1937,
+    "completion_tokens": 151,
+    "model_seconds": 33.94,
+    "api_fee_usd": 0.0,
+    "total_seconds": 65.08,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Tordesillas",
+     "revision 1376974814"
+    ],
+    [
+     "Treaty of Zaragoza",
+     "revision 1380022410"
+    ],
+    [
+     "Treaty of El Pardo (1778)",
+     "revision 1381965827"
+    ],
+    [
+     "Tordesillas",
+     "revision 1376974814"
+    ],
+    [
+     "First Treaty of San Ildefonso",
+     "revision 1372949821"
+    ],
+    [
+     "Treaty of Zaragoza",
+     "revision 1380022410"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 14,
+   "question": "Who was Ada Lovelace's father?",
+   "claims": [
+    {
+     "text": "Ada Lovelace's father was Lord Byron.",
+     "sources": [
+      3,
+      4
+     ],
+     "status": "unsupported",
+     "quote": "Ada did not have a relationship with her father. He died in April 1824 when she was eight years old. Her mother was the only significant parental figure in her life.",
+     "reason": "the source contradicts this"
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 1754,
+    "completion_tokens": 125,
+    "model_seconds": 21.02,
+    "api_fee_usd": 0.0,
+    "total_seconds": 47.22,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Ada Lovelace",
+     "revision 1391368534"
+    ],
+    [
+     "Ada Lovelace",
+     "revision 1391368534"
+    ],
+    [
+     "Ada Lovelace",
+     "revision 1391368534"
+    ],
+    [
+     "Ada Lovelace",
+     "revision 1391368534"
+    ],
+    [
+     "Ada Lovelace",
+     "revision 1391368534"
+    ],
+    [
+     "Ada Lovelace",
+     "revision 1391368534"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "unsupported"
+  },
+  {
+   "id": 15,
+   "question": "On which island is Mount Erebus?",
+   "claims": [
+    {
+     "text": "Mount Erebus is located on Ross Island in the Ross Dependency in Antarctica.",
+     "sources": [
+      1
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "Mount Erebus () is the southernmost active volcano on Earth, located on Ross Island in the Ross Dependency in Antarctica."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 1717,
+    "completion_tokens": 102,
+    "model_seconds": 16.14,
+    "api_fee_usd": 0.0,
+    "total_seconds": 41.83,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Mount Erebus",
+     "revision 1386662018"
+    ],
+    [
+     "Mount Erebus",
+     "revision 1386662018"
+    ],
+    [
+     "Erebus hotspot",
+     "revision 1371982349"
+    ],
+    [
+     "Mount Erebus (Canada)",
+     "revision 1372360154"
+    ],
+    [
+     "Mount Erebus",
+     "revision 1386662018"
+    ],
+    [
+     "Mount Erebus",
+     "revision 1386662018"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 16,
+   "question": "In what year did Barbara McClintock receive the Nobel Prize?",
+   "claims": [
+    {
+     "text": "Barbara McClintock received the Nobel Prize in 1983.",
+     "sources": [
+      3,
+      5
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "It was given to her by the Nobel Foundation for discovering 'mobile genetic elements'; this was more than 30 years after she initially described the phenomenon of controlling elements."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 1816,
+    "completion_tokens": 125,
+    "model_seconds": 21.42,
+    "api_fee_usd": 0.0,
+    "total_seconds": 47.25,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Barbara McClintock",
+     "revision 1390764824"
+    ],
+    [
+     "Barbara McClintock",
+     "revision 1390764824"
+    ],
+    [
+     "Barbara McClintock",
+     "revision 1390764824"
+    ],
+    [
+     "Barbara McClintock",
+     "revision 1390764824"
+    ],
+    [
+     "Barbara McClintock",
+     "revision 1390764824"
+    ],
+    [
+     "Barbara McClintock",
+     "revision 1390764824"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 17,
+   "question": "Which river is the Grand Coulee Dam on?",
+   "claims": [
+    {
+     "text": "The Grand Coulee Dam is on the Columbia River.",
+     "sources": [
+      1
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "The Grand Coulee Dam is a concrete gravity dam on the Columbia River in the U.S. state of Washington,"
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 1546,
+    "completion_tokens": 101,
+    "model_seconds": 27.46,
+    "api_fee_usd": 0.0,
+    "total_seconds": 53.2,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Grand Coulee Dam",
+     "revision 1390045298"
+    ],
+    [
+     "Grand Coulee",
+     "revision 1370328050"
+    ],
+    [
+     "Grand Coulee Dam",
+     "revision 1390045298"
+    ],
+    [
+     "Grand Coulee Bridge",
+     "revision 1391698298"
+    ],
+    [
+     "Grand Coulee",
+     "revision 1370328050"
+    ],
+    [
+     "Grand Coulee Dam",
+     "revision 1390045298"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 18,
+   "question": "In what year was the Wu experiment on parity conducted?",
+   "claims": [
+    {
+     "text": "The Wu experiment on parity was conducted in 1956.",
+     "sources": [
+      1,
+      4
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "The Wu experiment was a particle and nuclear physics experiment conducted in 1956 by the Chinese-American physicist Chien-Shiung Wu in collaboration with the Low Temperature Group of the US National Bureau of Standards."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 1752,
+    "completion_tokens": 126,
+    "model_seconds": 26.19,
+    "api_fee_usd": 0.0,
+    "total_seconds": 53.7,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Wu experiment",
+     "revision 1386644542"
+    ],
+    [
+     "Wu experiment",
+     "revision 1386644542"
+    ],
+    [
+     "Wu experiment",
+     "revision 1386644542"
+    ],
+    [
+     "Wu experiment",
+     "revision 1386644542"
+    ],
+    [
+     "Wu experiment",
+     "revision 1386644542"
+    ],
+    [
+     "Wu experiment",
+     "revision 1386644542"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 19,
+   "question": "Which asteroid did Hayabusa2 collect samples from?",
+   "claims": [
+    {
+     "text": "Hayabusa2 collected samples from asteroid 162173 Ryugu.",
+     "sources": [
+      1,
+      2,
+      4,
+      5,
+      6
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "Hayabusa2 was launched on 3 December 2014 and rendezvoused in space with near-Earth asteroid 162173 Ryugu on 27 June 2018. It surveyed the asteroid for a year and a half and took samples."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 2503,
+    "completion_tokens": 156,
+    "model_seconds": 38.63,
+    "api_fee_usd": 0.0,
+    "total_seconds": 60.02,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Hayabusa2",
+     "revision 1390645687"
+    ],
+    [
+     "Hayabusa2",
+     "revision 1390645687"
+    ],
+    [
+     "OSIRIS-REx",
+     "revision 1389836562"
+    ],
+    [
+     "Hayabusa2",
+     "revision 1390645687"
+    ],
+    [
+     "Hayabusa2",
+     "revision 1390645687"
+    ],
+    [
+     "Hayabusa2",
+     "revision 1390645687"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 20,
+   "question": "Which asteroid did OSIRIS-REx collect samples from?",
+   "claims": [
+    {
+     "text": "OSIRIS-REx collected samples from 101955 Bennu.",
+     "sources": [
+      1,
+      3
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "A sample of the asteroid which was estimated to weigh at least 2 ounces (57 grams) was collected by OSIRIS-REx following the touch down."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 2013,
+    "completion_tokens": 130,
+    "model_seconds": 19.18,
+    "api_fee_usd": 0.0,
+    "total_seconds": 38.31,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "OSIRIS-REx",
+     "revision 1389836562"
+    ],
+    [
+     "OSIRIS-REx",
+     "revision 1389836562"
+    ],
+    [
+     "OSIRIS-REx",
+     "revision 1389836562"
+    ],
+    [
+     "OSIRIS-REx",
+     "revision 1389836562"
+    ],
+    [
+     "OSIRIS-REx",
+     "revision 1389836562"
+    ],
+    [
+     "OSIRIS-REx",
+     "revision 1389836562"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 21,
+   "question": "In which Spanish city is the Alhambra?",
+   "claims": [
+    {
+     "text": "The Alhambra is located in Granada, Spain.",
+     "sources": [
+      1,
+      2,
+      4,
+      5
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "The Alhambra (, Spanish: [aˈlambɾa]; Arabic: الْحَمْرَاء, romanized: al-ḥamrāʼ ) is a palace and fortress complex located in Granada, Spain."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 2452,
+    "completion_tokens": 135,
+    "model_seconds": 22.81,
+    "api_fee_usd": 0.0,
+    "total_seconds": 49.69,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Alhambra",
+     "revision 1391548153"
+    ],
+    [
+     "Alhambra",
+     "revision 1391548153"
+    ],
+    [
+     "Alhambra, California",
+     "revision 1385671454"
+    ],
+    [
+     "Alcazaba of the Alhambra",
+     "revision 1347493840"
+    ],
+    [
+     "Alhambra",
+     "revision 1391548153"
+    ],
+    [
+     "Alhambra, Phoenix",
+     "revision 1374588336"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 22,
+   "question": "In what year did the last captive quagga die in Amsterdam?",
+   "claims": [
+    {
+     "text": "The last captive quagga died in Amsterdam on 12 August 1883.",
+     "sources": [
+      4
+     ],
+     "status": "unsupported",
+     "quote": "The last captive quagga, a female in Amsterdam's Natura Artis Magistra zoo, lived there from 9 May 1867 until it died on 12 August 1883,",
+     "reason": "the source contradicts this"
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 1739,
+    "completion_tokens": 135,
+    "model_seconds": 19.75,
+    "api_fee_usd": 0.0,
+    "total_seconds": 46.03,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Quagga",
+     "revision 1382450473"
+    ],
+    [
+     "Quagga",
+     "revision 1382450473"
+    ],
+    [
+     "Quagga",
+     "revision 1382450473"
+    ],
+    [
+     "Plains zebra",
+     "revision 1388530215"
+    ],
+    [
+     "Quagga",
+     "revision 1382450473"
+    ],
+    [
+     "Quagga",
+     "revision 1382450473"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "unsupported"
+  },
+  {
+   "id": 23,
+   "question": "Who first described tardigrades in 1773?",
+   "claims": [
+    {
+     "text": "Johann August Ephraim Goeze first described tardigrades in 1773.",
+     "sources": [
+      4,
+      5
+     ],
+     "status": "unsupported",
+     "reason": "the checker could not point to a real quotation",
+     "quote": ""
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 2103,
+    "completion_tokens": 153,
+    "model_seconds": 30.15,
+    "api_fee_usd": 0.0,
+    "total_seconds": 55.54,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Tardigrade",
+     "revision 1390857444"
+    ],
+    [
+     "Tardigrade",
+     "revision 1390857444"
+    ],
+    [
+     "Tardigrade",
+     "revision 1390857444"
+    ],
+    [
+     "Johann August Ephraim Goeze",
+     "revision 1391453279"
+    ],
+    [
+     "Tardigrade",
+     "revision 1390857444"
+    ],
+    [
+     "Tardigrade",
+     "revision 1390857444"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "unsupported"
+  },
+  {
+   "id": 24,
+   "question": "Who created Esperanto?",
+   "claims": [
+    {
+     "text": "L. L. Zamenhof created Esperanto.",
+     "sources": [
+      1,
+      5
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "L. L. Zamenhof (15 December 1859 – 14 April 1917) was the creator of Esperanto, the most widely used constructed international auxiliary language."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 1839,
+    "completion_tokens": 119,
+    "model_seconds": 33.0,
+    "api_fee_usd": 0.0,
+    "total_seconds": 59.12,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Esperanto",
+     "revision 1392262176"
+    ],
+    [
+     "Esperanto",
+     "revision 1392262176"
+    ],
+    [
+     "Esperanto",
+     "revision 1392262176"
+    ],
+    [
+     "Esperanto",
+     "revision 1392262176"
+    ],
+    [
+     "L. L. Zamenhof",
+     "revision 1392369191"
+    ],
+    [
+     "Esperanto",
+     "revision 1392262176"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 25,
+   "question": "In what year was the Dewey Decimal Classification first published?",
+   "claims": [
+    {
+     "text": "The Dewey Decimal Classification was first published in 1876.",
+     "sources": [
+      2,
+      3,
+      5,
+      6
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "It was first published in the United States by Melvil Dewey in 1876."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 2172,
+    "completion_tokens": 100,
+    "model_seconds": 37.75,
+    "api_fee_usd": 0.0,
+    "total_seconds": 63.12,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Dewey Decimal Classification",
+     "revision 1390814780"
+    ],
+    [
+     "Dewey Decimal Classification",
+     "revision 1390814780"
+    ],
+    [
+     "Dewey Decimal Classification",
+     "revision 1390814780"
+    ],
+    [
+     "Dewey Decimal Classification",
+     "revision 1390814780"
+    ],
+    [
+     "Dewey Decimal Classification",
+     "revision 1390814780"
+    ],
+    [
+     "Dewey Decimal Classification",
+     "revision 1390814780"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 26,
+   "question": "In what year did the Carrington Event occur?",
+   "claims": [],
+   "cost": {
+    "calls": 2,
+    "prompt_tokens": 1298,
+    "completion_tokens": 42,
+    "model_seconds": 13.38,
+    "api_fee_usd": 0.0,
+    "total_seconds": 45.07,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Lisa Carrington",
+     "revision 1391879249"
+    ],
+    [
+     "Hereward Carrington",
+     "revision 1384347214"
+    ],
+    [
+     "Hereward Carrington",
+     "revision 1384347214"
+    ],
+    [
+     "Lisa Carrington",
+     "revision 1391879249"
+    ],
+    [
+     "Lisa Carrington",
+     "revision 1391879249"
+    ],
+    [
+     "Lisa Carrington",
+     "revision 1391879249"
+    ]
+   ],
+   "outcome": "declined",
+   "lead_status": null
+  },
+  {
+   "id": 27,
+   "question": "In what year did the Tunguska event occur?",
+   "claims": [
+    {
+     "text": "The Tunguska event occurred in 1908.",
+     "sources": [
+      1,
+      3
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "The Tunguska event was a large explosion that occurred on the morning of 30 June [O.S. 17 June] 1908, at around 7:14 KRAT (0:14 UT) in Central Siberia, then part of the Russian Empire."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 1926,
+    "completion_tokens": 151,
+    "model_seconds": 39.13,
+    "api_fee_usd": 0.0,
+    "total_seconds": 65.33,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Tunguska event",
+     "revision 1392411610"
+    ],
+    [
+     "Tunguska event",
+     "revision 1392411610"
+    ],
+    [
+     "Tunguska event",
+     "revision 1392411610"
+    ],
+    [
+     "Tunguska event",
+     "revision 1392411610"
+    ],
+    [
+     "Tunguska event",
+     "revision 1392411610"
+    ],
+    [
+     "Tunguska event",
+     "revision 1392411610"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 28,
+   "question": "Who deciphered Linear B?",
+   "claims": [
+    {
+     "text": "Michael Ventris deciphered Linear B.",
+     "sources": [
+      1,
+      3,
+      4,
+      5
+     ],
+     "status": "unsupported",
+     "reason": "the checker could not point to a real quotation",
+     "quote": ""
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 2316,
+    "completion_tokens": 92,
+    "model_seconds": 16.63,
+    "api_fee_usd": 0.0,
+    "total_seconds": 43.32,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Linear B",
+     "revision 1381263317"
+    ],
+    [
+     "Linear B",
+     "revision 1381263317"
+    ],
+    [
+     "Michael Ventris",
+     "revision 1386472997"
+    ],
+    [
+     "Michael Ventris",
+     "revision 1386472997"
+    ],
+    [
+     "Linear B",
+     "revision 1381263317"
+    ],
+    [
+     "Linear B",
+     "revision 1381263317"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "unsupported"
+  },
+  {
+   "id": 29,
+   "question": "Which country is the okapi endemic to?",
+   "claims": [
+    {
+     "text": "The okapi is endemic to the northeast Democratic Republic of the Congo.",
+     "sources": [
+      1,
+      4
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "The okapi (Okapia johnstoni; ), also known as forest giraffe and zebra giraffe, is an artiodactyl mammal that is endemic to the northeast Democratic Republic of the Congo."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 1810,
+    "completion_tokens": 119,
+    "model_seconds": 19.07,
+    "api_fee_usd": 0.0,
+    "total_seconds": 44.45,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Okapi",
+     "revision 1389119103"
+    ],
+    [
+     "Okapi",
+     "revision 1389119103"
+    ],
+    [
+     "Okapi",
+     "revision 1389119103"
+    ],
+    [
+     "Okapi",
+     "revision 1389119103"
+    ],
+    [
+     "Okapi Conservation Project",
+     "revision 1388623314"
+    ],
+    [
+     "Okapi Wildlife Reserve",
+     "revision 1365738268"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 30,
+   "question": "In which city is the Winchester Mystery House?",
+   "claims": [
+    {
+     "text": "The Winchester Mystery House is in San Jose, California.",
+     "sources": [
+      1
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "The Winchester Mystery House is a mansion in San Jose, California,"
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 1424,
+    "completion_tokens": 89,
+    "model_seconds": 12.48,
+    "api_fee_usd": 0.0,
+    "total_seconds": 38.42,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Winchester Mystery House",
+     "revision 1391726284"
+    ],
+    [
+     "Winchester Mystery House",
+     "revision 1391726284"
+    ],
+    [
+     "Winchester Mystery House",
+     "revision 1391726284"
+    ],
+    [
+     "Winchester Mystery House",
+     "revision 1391726284"
+    ],
+    [
+     "Sarah Winchester",
+     "revision 1387671554"
+    ],
+    [
+     "Winchester Mystery House",
+     "revision 1391726284"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 31,
+   "question": "In which U.S. state was the Bretton Woods Conference held?",
+   "claims": [
+    {
+     "text": "The Bretton Woods Conference was held in New Hampshire.",
+     "sources": [
+      1,
+      2,
+      4
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "The Bretton Woods Conference, formally known as the United Nations Monetary and Financial Conference, was the gathering of 730 delegates from all 44 allied nations at the Mount Washington Hotel, in Bretton Woods, New Hampshire, United States, to regulate what would be the international monetary and financial order after the conclusion of World War II."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 1867,
+    "completion_tokens": 154,
+    "model_seconds": 21.58,
+    "api_fee_usd": 0.0,
+    "total_seconds": 46.74,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Bretton Woods Conference",
+     "revision 1392309730"
+    ],
+    [
+     "Bretton Woods, New Hampshire",
+     "revision 1374146086"
+    ],
+    [
+     "Bretton Woods, New Hampshire",
+     "revision 1374146086"
+    ],
+    [
+     "Bretton Woods Conference",
+     "revision 1392309730"
+    ],
+    [
+     "Bretton Woods Committee",
+     "revision 1391162069"
+    ],
+    [
+     "Bretton Woods Conference",
+     "revision 1392309730"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 32,
+   "question": "Who first observed the radio signals of a pulsar as a graduate student in 1967?",
+   "claims": [
+    {
+     "text": "Jocelyn Bell first observed the radio signals of a pulsar as a graduate student in 1967.",
+     "sources": [
+      3
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "Signals from the first discovered pulsar were initially observed by Jocelyn Bell while analyzing data recorded on August 6, 1967, from a newly commissioned radio telescope that she helped build."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 1694,
+    "completion_tokens": 137,
+    "model_seconds": 23.52,
+    "api_fee_usd": 0.0,
+    "total_seconds": 49.67,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Pulsar",
+     "revision 1392957389"
+    ],
+    [
+     "Pulsar",
+     "revision 1392957389"
+    ],
+    [
+     "Pulsar",
+     "revision 1392957389"
+    ],
+    [
+     "Pulsar",
+     "revision 1392957389"
+    ],
+    [
+     "PSR B1919+21",
+     "revision 1380701333"
+    ],
+    [
+     "Pulsar",
+     "revision 1392957389"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 33,
+   "question": "What is the maximum depth of Lake Baikal in metres?",
+   "claims": [
+    {
+     "text": "The maximum depth of Lake Baikal is 1,642 metres.",
+     "sources": [
+      1,
+      2
+     ],
+     "status": "unsupported",
+     "reason": "the checker could not point to a real quotation",
+     "quote": ""
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 2097,
+    "completion_tokens": 115,
+    "model_seconds": 26.34,
+    "api_fee_usd": 0.0,
+    "total_seconds": 53.48,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Lake Baikal",
+     "revision 1390521561"
+    ],
+    [
+     "Lake Baikal",
+     "revision 1390521561"
+    ],
+    [
+     "Lake Baikal",
+     "revision 1390521561"
+    ],
+    [
+     "Lake Baikal",
+     "revision 1390521561"
+    ],
+    [
+     "Lake Baikal",
+     "revision 1390521561"
+    ],
+    [
+     "Lake Baikal",
+     "revision 1390521561"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "unsupported"
+  },
+  {
+   "id": 34,
+   "question": "Which chemical element is named after Lise Meitner?",
+   "claims": [
+    {
+     "text": "The chemical element meitnerium is named after Lise Meitner.",
+     "sources": [
+      1
+     ],
+     "status": "unsupported",
+     "reason": "the checker could not point to a real quotation",
+     "quote": ""
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 1689,
+    "completion_tokens": 98,
+    "model_seconds": 15.94,
+    "api_fee_usd": 0.0,
+    "total_seconds": 42.57,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Lise Meitner",
+     "revision 1383457726"
+    ],
+    [
+     "Lise Meitner",
+     "revision 1383457726"
+    ],
+    [
+     "Lise Meitner",
+     "revision 1383457726"
+    ],
+    [
+     "Lise Meitner",
+     "revision 1383457726"
+    ],
+    [
+     "Lise Meitner",
+     "revision 1383457726"
+    ],
+    [
+     "Lise Meitner",
+     "revision 1383457726"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "unsupported"
+  },
+  {
+   "id": 35,
+   "question": "Who developed the Apgar score?",
+   "claims": [
+    {
+     "text": "Virginia Apgar developed the Apgar score.",
+     "sources": [
+      1,
+      4
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "In 1953, she introduced the first test, called the Apgar score, to assess the health of newborn babies."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 1829,
+    "completion_tokens": 109,
+    "model_seconds": 13.91,
+    "api_fee_usd": 0.0,
+    "total_seconds": 38.92,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Virginia Apgar",
+     "revision 1387792083"
+    ],
+    [
+     "Apgar score",
+     "revision 1386813051"
+    ],
+    [
+     "Apgar score",
+     "revision 1386813051"
+    ],
+    [
+     "Virginia Apgar",
+     "revision 1387792083"
+    ],
+    [
+     "Virginia Apgar",
+     "revision 1387792083"
+    ],
+    [
+     "Apgar score",
+     "revision 1386813051"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 36,
+   "question": "Which comet did the Rosetta spacecraft orbit?",
+   "claims": [
+    {
+     "text": "The Rosetta spacecraft orbited comet 67P/Churyumov–Gerasimenko.",
+     "sources": [
+      1,
+      2,
+      4
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "On 6 August 2014, the spacecraft reached the comet and performed a series of manoeuvers to eventually orbit the comet at distances of 30 to 10 kilometres (19 to 6 mi)."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 2098,
+    "completion_tokens": 141,
+    "model_seconds": 18.58,
+    "api_fee_usd": 0.0,
+    "total_seconds": 45.74,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Rosetta (spacecraft)",
+     "revision 1387228021"
+    ],
+    [
+     "Rosetta (spacecraft)",
+     "revision 1387228021"
+    ],
+    [
+     "Rosetta (spacecraft)",
+     "revision 1387228021"
+    ],
+    [
+     "Rosetta (spacecraft)",
+     "revision 1387228021"
+    ],
+    [
+     "Rosetta (spacecraft)",
+     "revision 1387228021"
+    ],
+    [
+     "Rosetta (spacecraft)",
+     "revision 1387228021"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 37,
+   "question": "Who was the first woman to win the Fields Medal?",
+   "claims": [
+    {
+     "text": "Maryam Mirzakhani from Iran in 2014 was the first female Fields Medalist.",
+     "sources": [
+      2,
+      3
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "The Fields Medal has had three female recipients: Maryam Mirzakhani from Iran in 2014, Maryna Viazovska from Ukraine in 2022, and Hong Wang from China in 2026."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 1847,
+    "completion_tokens": 135,
+    "model_seconds": 17.37,
+    "api_fee_usd": 0.0,
+    "total_seconds": 43.85,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Fields Medal",
+     "revision 1390805764"
+    ],
+    [
+     "Fields Medal",
+     "revision 1390805764"
+    ],
+    [
+     "Fields Medal",
+     "revision 1390805764"
+    ],
+    [
+     "Fields Medal",
+     "revision 1390805764"
+    ],
+    [
+     "Fields Medal",
+     "revision 1390805764"
+    ],
+    [
+     "Participation of women in the Olympics",
+     "revision 1392574162"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 38,
+   "question": "On which Greek island's coast was the Antikythera mechanism found?",
+   "claims": [
+    {
+     "text": "The Antikythera mechanism was found off the coast of the Greek island Antikythera.",
+     "sources": [
+      1,
+      5
+     ],
+     "status": "unsupported",
+     "reason": "the checker could not point to a real quotation",
+     "quote": ""
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 2035,
+    "completion_tokens": 131,
+    "model_seconds": 15.8,
+    "api_fee_usd": 0.0,
+    "total_seconds": 41.25,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Antikythera mechanism",
+     "revision 1391705509"
+    ],
+    [
+     "Antikythera mechanism",
+     "revision 1391705509"
+    ],
+    [
+     "Antikythera",
+     "revision 1375779865"
+    ],
+    [
+     "Antikythera",
+     "revision 1375779865"
+    ],
+    [
+     "Antikythera mechanism",
+     "revision 1391705509"
+    ],
+    [
+     "Antikythera",
+     "revision 1375779865"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "unsupported"
+  },
+  {
+   "id": 39,
+   "question": "In what year did Voyager 1 launch?",
+   "claims": [
+    {
+     "text": "Voyager 1 launched in 1977.",
+     "sources": [
+      1,
+      3,
+      4
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "Voyager 1 is a space probe launched by NASA on September 5, 1977, as part of the Voyager program, to study the outer Solar System and the interstellar space beyond the Sun's heliosphere."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 2116,
+    "completion_tokens": 137,
+    "model_seconds": 17.59,
+    "api_fee_usd": 0.0,
+    "total_seconds": 45.24,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Voyager 1",
+     "revision 1392842247"
+    ],
+    [
+     "Voyager 1",
+     "revision 1392842247"
+    ],
+    [
+     "Voyager 1",
+     "revision 1392842247"
+    ],
+    [
+     "Voyager 2",
+     "revision 1392583801"
+    ],
+    [
+     "Voyager 1",
+     "revision 1392842247"
+    ],
+    [
+     "Voyager 1",
+     "revision 1392842247"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 40,
+   "question": "Who composed the opera Treemonisha?",
+   "claims": [
+    {
+     "text": "Scott Joplin composed the opera Treemonisha.",
+     "sources": [
+      1,
+      5
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "Treemonisha (1911) is an opera by American ragtime composer Scott Joplin."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 1851,
+    "completion_tokens": 102,
+    "model_seconds": 12.45,
+    "api_fee_usd": 0.0,
+    "total_seconds": 38.92,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Treemonisha",
+     "revision 1391930812"
+    ],
+    [
+     "Treemonisha",
+     "revision 1391930812"
+    ],
+    [
+     "Treemonisha",
+     "revision 1391930812"
+    ],
+    [
+     "Treemonisha",
+     "revision 1391930812"
+    ],
+    [
+     "Treemonisha",
+     "revision 1391930812"
+    ],
+    [
+     "Scott Joplin",
+     "revision 1392847944"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  }
+ ]
+}

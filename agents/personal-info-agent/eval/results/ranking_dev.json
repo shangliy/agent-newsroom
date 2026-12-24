@@ -1,0 +1,77 @@
+{
+ "part": "ranking",
+ "split": "dev",
+ "model": "qwen2.5:7b-instruct",
+ "embed_model": "nomic-embed-text",
+ "run_at": "2026-12-23T18:02:16-0800",
+ "seconds": 0.8,
+ "summary": {
+  "cases": 4,
+  "slots": 12,
+  "popularity": 6,
+  "relevance_only": 6,
+  "with_memory": 9
+ },
+ "rows": [
+  {
+   "query": "python",
+   "preference": "computer programming",
+   "order": [
+    "Python (programming language)",
+    "CPython",
+    "Ball python",
+    "Pip (package manager)",
+    "Burmese python",
+    "Reticulated python"
+   ],
+   "popularity": 1,
+   "relevance_only": 2,
+   "with_memory": 2
+  },
+  {
+   "query": "python",
+   "preference": "snakes and reptiles",
+   "order": [
+    "Python (programming language)",
+    "Ball python",
+    "Burmese python",
+    "Reticulated python",
+    "CPython",
+    "Pip (package manager)"
+   ],
+   "popularity": 2,
+   "relevance_only": 1,
+   "with_memory": 2
+  },
+  {
+   "query": "jaguar",
+   "preference": "wild animals",
+   "order": [
+    "Jaguarundi",
+    "Jaguar",
+    "Jaguar Cars",
+    "Jaguar XK",
+    "Jaguar E-Type",
+    "Panthera"
+   ],
+   "popularity": 2,
+   "relevance_only": 1,
+   "with_memory": 2
+  },
+  {
+   "query": "jaguar",
+   "preference": "classic cars",
+   "order": [
+    "Jaguar Cars",
+    "Jaguar E-Type",
+    "Jaguar XK",
+    "Jaguar",
+    "Jaguarundi",
+    "Panthera"
+   ],
+   "popularity": 1,
+   "relevance_only": 2,
+   "with_memory": 3
+  }
+ ]
+}

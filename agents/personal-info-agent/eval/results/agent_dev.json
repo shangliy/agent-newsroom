@@ -1,0 +1,580 @@
+{
+ "part": "agent",
+ "split": "dev",
+ "model": "qwen2.5:7b-instruct",
+ "embed_model": "nomic-embed-text",
+ "run_at": "2026-12-23T17:58:31-0800",
+ "seconds": 407.0,
+ "summary": {
+  "n": 10,
+  "correct": 10,
+  "wrong": 0,
+  "declined": 0,
+  "wrong_and_shown_as_supported": 0,
+  "correct_but_flagged": 1,
+  "claims": 11,
+  "claims_marked_supported": 10,
+  "questions_with_source_errors": 0,
+  "mean_tokens": 2178,
+  "mean_model_seconds": 6.7,
+  "api_fee_usd": 0.0
+ },
+ "rows": [
+  {
+   "id": 1,
+   "question": "What ship did the SS Mont-Blanc collide with in the Halifax Explosion?",
+   "claims": [
+    {
+     "text": "SS Mont-Blanc collided with SS Imo in the Halifax Explosion.",
+     "sources": [
+      4,
+      5
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "At roughly 8:45 am, she collided at low speed, about one knot (1.2 mph; 1.9 km/h), with the unladen Imo, chartered by the Commission for Relief in Belgium to pick up a cargo of relief supplies in New York."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 1849,
+    "completion_tokens": 138,
+    "model_seconds": 7.4,
+    "api_fee_usd": 0.0,
+    "total_seconds": 54.75,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "SS Mont-Blanc",
+     "revision 1388633577"
+    ],
+    [
+     "SS Mont-Blanc",
+     "revision 1388633577"
+    ],
+    [
+     "Halifax Explosion",
+     "revision 1390193083"
+    ],
+    [
+     "Halifax Explosion",
+     "revision 1390193083"
+    ],
+    [
+     "Halifax Explosion",
+     "revision 1390193083"
+    ],
+    [
+     "Halifax Explosion",
+     "revision 1390193083"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 2,
+   "question": "Who designed the Sydney Opera House?",
+   "claims": [
+    {
+     "text": "Jørn Utzon designed the Sydney Opera House.",
+     "sources": [
+      1,
+      3
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "The winner, announced in Sydney on 29 January 1957, was Danish architect Jørn Utzon."
+    },
+    {
+     "text": "The design was selected in a competition held by Joseph Cahill on 13 September 1955.",
+     "sources": [
+      4
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "An international design competition with a grand prize of 5,000 Australian pounds was launched by Cahill on 13 September 1955 and received 233 entries, representing architects from 32 countries."
+    }
+   ],
+   "cost": {
+    "calls": 4,
+    "prompt_tokens": 2323,
+    "completion_tokens": 204,
+    "model_seconds": 10.55,
+    "api_fee_usd": 0.0,
+    "total_seconds": 42.87,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Sydney Opera House",
+     "revision 1391414852"
+    ],
+    [
+     "Sydney Opera House",
+     "revision 1391414852"
+    ],
+    [
+     "Sydney Opera House",
+     "revision 1391414852"
+    ],
+    [
+     "Sydney Opera House",
+     "revision 1391414852"
+    ],
+    [
+     "Sydney Opera House",
+     "revision 1391414852"
+    ],
+    [
+     "Sydney Opera House",
+     "revision 1391414852"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 3,
+   "question": "In what year did the warship Vasa sink?",
+   "claims": [
+    {
+     "text": "The warship Vasa sank in 1628.",
+     "sources": [
+      1
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "The ship sank after sailing roughly 1,300 m (1,400 yd) into her maiden voyage on 10 August 1628."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 1768,
+    "completion_tokens": 116,
+    "model_seconds": 4.91,
+    "api_fee_usd": 0.0,
+    "total_seconds": 38.27,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Vasa (ship)",
+     "revision 1392642203"
+    ],
+    [
+     "Vasa (ship)",
+     "revision 1392642203"
+    ],
+    [
+     "Vasa (ship)",
+     "revision 1392642203"
+    ],
+    [
+     "Vasa (ship)",
+     "revision 1392642203"
+    ],
+    [
+     "Vasa (ship)",
+     "revision 1392642203"
+    ],
+    [
+     "Vasa (ship)",
+     "revision 1392642203"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 4,
+   "question": "Which country does the island of Socotra belong to?",
+   "claims": [
+    {
+     "text": "Socotra belongs to Yemen.",
+     "sources": [
+      1,
+      3,
+      4
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "Since Yemeni unification in 1990, Socotra has been a part of the Republic of Yemen, affiliated first to Aden Governorate. In 2004, it was moved to be a part of the Hadhramaut Governorate. Later, in 2013, it became a governorate of its own."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 2201,
+    "completion_tokens": 154,
+    "model_seconds": 8.23,
+    "api_fee_usd": 0.0,
+    "total_seconds": 39.15,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Socotra",
+     "revision 1392550052"
+    ],
+    [
+     "Socotra Governorate",
+     "revision 1391434942"
+    ],
+    [
+     "Socotra Governorate",
+     "revision 1391434942"
+    ],
+    [
+     "Socotra",
+     "revision 1392550052"
+    ],
+    [
+     "Socotra",
+     "revision 1392550052"
+    ],
+    [
+     "Socotra",
+     "revision 1392550052"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 5,
+   "question": "Who invented Kevlar?",
+   "claims": [
+    {
+     "text": "Stephanie Kwolek invented Kevlar.",
+     "sources": [
+      1,
+      3,
+      4
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "Poly-paraphenylene terephthalamide (K29) was invented by the American chemist Stephanie Kwolek while working for DuPont, in anticipation of a gasoline shortage."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 1964,
+    "completion_tokens": 123,
+    "model_seconds": 6.94,
+    "api_fee_usd": 0.0,
+    "total_seconds": 40.79,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Kevlar",
+     "revision 1391277316"
+    ],
+    [
+     "Kevlar",
+     "revision 1391277316"
+    ],
+    [
+     "Kevlar",
+     "revision 1391277316"
+    ],
+    [
+     "Kevlar",
+     "revision 1391277316"
+    ],
+    [
+     "Stephanie Kwolek",
+     "revision 1386469174"
+    ],
+    [
+     "Stephanie Kwolek",
+     "revision 1386469174"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 6,
+   "question": "Who worked with Hedy Lamarr on a frequency-hopping radio guidance system for torpedoes?",
+   "claims": [
+    {
+     "text": "Hedy Lamarr worked with George Antheil on a frequency-hopping radio guidance system for torpedoes.",
+     "sources": [
+      1
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "At the beginning of World War II, along with composer George Antheil, Lamarr invented a radio guidance system for Allied torpedoes that used spread spectrum and frequency hopping technology to defeat the threat of radio jamming by the Axis powers."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 1590,
+    "completion_tokens": 139,
+    "model_seconds": 4.12,
+    "api_fee_usd": 0.0,
+    "total_seconds": 35.97,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Hedy Lamarr",
+     "revision 1392325692"
+    ],
+    [
+     "Hedy Lamarr",
+     "revision 1392325692"
+    ],
+    [
+     "Hedy Lamarr",
+     "revision 1392325692"
+    ],
+    [
+     "Hedy Lamarr",
+     "revision 1392325692"
+    ],
+    [
+     "Hedy Lamarr",
+     "revision 1392325692"
+    ],
+    [
+     "Hedy Lamarr",
+     "revision 1392325692"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 7,
+   "question": "In what year did the original Tacoma Narrows Bridge collapse?",
+   "claims": [
+    {
+     "text": "The original Tacoma Narrows Bridge collapsed in 1940.",
+     "sources": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "The first Tacoma Narrows Bridge opened to traffic on July 1, 1940. Its main span collapsed into the Tacoma Narrows four months later on November 7, 1940, at 11:00 a.m. (Pacific time) possibly as a result of aeroelastic flutter caused by a 42 mph (68 km/h) wind."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 2270,
+    "completion_tokens": 173,
+    "model_seconds": 7.47,
+    "api_fee_usd": 0.0,
+    "total_seconds": 39.33,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Tacoma Narrows Bridge",
+     "revision 1392203084"
+    ],
+    [
+     "Tacoma Narrows Bridge (1940)",
+     "revision 1386041407"
+    ],
+    [
+     "Tacoma Narrows Bridge",
+     "revision 1392203084"
+    ],
+    [
+     "Tacoma Narrows Bridge (1940)",
+     "revision 1386041407"
+    ],
+    [
+     "Tacoma Narrows Bridge (1950)",
+     "revision 1375701408"
+    ],
+    [
+     "Tacoma Narrows Bridge (1950)",
+     "revision 1375701408"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 8,
+   "question": "In which city did the Great Molasses Flood happen?",
+   "claims": [
+    {
+     "text": "The Great Molasses Flood happened in Boston.",
+     "sources": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "The Great Molasses Flood, also known as the Boston Molasses Disaster, was a disaster that occurred on January 15, 1919, in the North End neighborhood of Boston, Massachusetts."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 2544,
+    "completion_tokens": 126,
+    "model_seconds": 7.89,
+    "api_fee_usd": 0.0,
+    "total_seconds": 41.22,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Great Molasses Flood",
+     "revision 1390523877"
+    ],
+    [
+     "Great Molasses Flood",
+     "revision 1390523877"
+    ],
+    [
+     "Great Molasses Flood",
+     "revision 1390523877"
+    ],
+    [
+     "Great Molasses Flood",
+     "revision 1390523877"
+    ],
+    [
+     "Great Molasses Flood",
+     "revision 1390523877"
+    ],
+    [
+     "Great Molasses Flood",
+     "revision 1390523877"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  },
+  {
+   "id": 9,
+   "question": "Who discovered the moons of Mars?",
+   "claims": [
+    {
+     "text": "Asaph Hall discovered the moons of Mars in August 1877.",
+     "sources": [
+      3,
+      5
+     ],
+     "status": "unsupported",
+     "reason": "the checker could not point to a real quotation",
+     "quote": ""
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 2004,
+    "completion_tokens": 148,
+    "model_seconds": 6.51,
+    "api_fee_usd": 0.0,
+    "total_seconds": 38.9,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "Moons of Mars",
+     "revision 1386823204"
+    ],
+    [
+     "Moons of Mars",
+     "revision 1386823204"
+    ],
+    [
+     "Moons of Mars",
+     "revision 1386823204"
+    ],
+    [
+     "Moons of Mars",
+     "revision 1386823204"
+    ],
+    [
+     "Moons of Mars",
+     "revision 1386823204"
+    ],
+    [
+     "Moons of Mars",
+     "revision 1386823204"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "unsupported"
+  },
+  {
+   "id": 10,
+   "question": "Who wrote the novel The Left Hand of Darkness?",
+   "claims": [
+    {
+     "text": "The Left Hand of Darkness was written by Ursula K. Le Guin.",
+     "sources": [
+      1,
+      2,
+      5
+     ],
+     "status": "supported",
+     "reason": "quotation found in the cited source",
+     "quote": "The Left Hand of Darkness is a science fiction novel by the American writer Ursula K. Le Guin."
+    }
+   ],
+   "cost": {
+    "calls": 3,
+    "prompt_tokens": 1837,
+    "completion_tokens": 114,
+    "model_seconds": 3.28,
+    "api_fee_usd": 0.0,
+    "total_seconds": 35.77,
+    "model": "qwen2.5:7b-instruct"
+   },
+   "source_errors": [],
+   "sources": [
+    [
+     "The Left Hand of Darkness",
+     "revision 1391006351"
+    ],
+    [
+     "The Left Hand of Darkness",
+     "revision 1391006351"
+    ],
+    [
+     "The Left Hand of Darkness",
+     "revision 1391006351"
+    ],
+    [
+     "The Left Hand of Darkness",
+     "revision 1391006351"
+    ],
+    [
+     "The Left Hand of Darkness",
+     "revision 1391006351"
+    ],
+    [
+     "The Left Hand of Darkness",
+     "revision 1391006351"
+    ]
+   ],
+   "outcome": "correct",
+   "lead_status": "supported"
+  }
+ ]
+}

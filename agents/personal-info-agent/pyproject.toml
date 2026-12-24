@@ -1,0 +1,20 @@
+[project]
+name = "personal-info-agent"
+version = "0.1.0"
+description = "Prototype of a personal information agent that cites and checks its sources"
+requires-python = ">=3.11,<3.13"
+dependencies = ["adalflow[ollama,openai]==1.1.4"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+pia = "pia.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["pia"]
+package-data = { pia = ["page.html"] }

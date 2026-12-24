@@ -1,0 +1,164 @@
+{
+ "part": "baseline",
+ "split": "test",
+ "model": "qwen2.5:7b-instruct",
+ "embed_model": "nomic-embed-text",
+ "run_at": "2026-12-23T18:10:03-0800",
+ "seconds": 154.1,
+ "summary": {
+  "correct": 27,
+  "n": 30
+ },
+ "rows": [
+  {
+   "id": 11,
+   "answer": "Neptune's moon Triton was discovered by William Lassell in 1846.",
+   "correct": true
+  },
+  {
+   "id": 12,
+   "answer": "1825",
+   "correct": true
+  },
+  {
+   "id": 13,
+   "answer": "1494",
+   "correct": true
+  },
+  {
+   "id": 14,
+   "answer": "Ada Lovelace's father was Lord Byron.",
+   "correct": true
+  },
+  {
+   "id": 15,
+   "answer": "Mount Erebus is on Ross Island in Antarctica.",
+   "correct": true
+  },
+  {
+   "id": 16,
+   "answer": "1983",
+   "correct": true
+  },
+  {
+   "id": 17,
+   "answer": "The Columbia River",
+   "correct": true
+  },
+  {
+   "id": 18,
+   "answer": "1957",
+   "correct": false
+  },
+  {
+   "id": 19,
+   "answer": "Hayabusa2 collected samples from asteroid Ryugu.",
+   "correct": true
+  },
+  {
+   "id": 20,
+   "answer": "OSIRIS-REx collected samples from Bennu.",
+   "correct": true
+  },
+  {
+   "id": 21,
+   "answer": "The Alhambra is in Granada.",
+   "correct": true
+  },
+  {
+   "id": 22,
+   "answer": "1883",
+   "correct": true
+  },
+  {
+   "id": 23,
+   "answer": "Antonie van Leeuwenhoek",
+   "correct": false
+  },
+  {
+   "id": 24,
+   "answer": "Ludwig Lazarus Zamenhof created Esperanto.",
+   "correct": true
+  },
+  {
+   "id": 25,
+   "answer": "1876",
+   "correct": true
+  },
+  {
+   "id": 26,
+   "answer": "1859",
+   "correct": true
+  },
+  {
+   "id": 27,
+   "answer": "1908",
+   "correct": true
+  },
+  {
+   "id": 28,
+   "answer": "Michael Ventris deciphered Linear B.",
+   "correct": true
+  },
+  {
+   "id": 29,
+   "answer": "The okapi is endemic to the Democratic Republic of Congo.",
+   "correct": true
+  },
+  {
+   "id": 30,
+   "answer": "San Jose, California",
+   "correct": true
+  },
+  {
+   "id": 31,
+   "answer": "New Hampshire",
+   "correct": true
+  },
+  {
+   "id": 32,
+   "answer": "Jocelyn Bell Burnell",
+   "correct": true
+  },
+  {
+   "id": 33,
+   "answer": "url: https://en.wikipedia.org/wiki/Lake_Baikal, text: The maximum depth of Lake Baikal is 1,642 metres.",
+   "correct": true
+  },
+  {
+   "id": 34,
+   "answer": "Lise Meitner is not named after any chemical element.",
+   "correct": false
+  },
+  {
+   "id": 35,
+   "answer": "The Apgar score was developed by Virginia Apgar.",
+   "correct": true
+  },
+  {
+   "id": 36,
+   "answer": "Comet 67P/Churyumov-Gerasimenko",
+   "correct": true
+  },
+  {
+   "id": 37,
+   "answer": "Maryam Mirzakhani",
+   "correct": true
+  },
+  {
+   "id": 38,
+   "answer": "Antikythera",
+   "correct": true
+  },
+  {
+   "id": 39,
+   "answer": "1977",
+   "correct": true
+  },
+  {
+   "id": 40,
+   "answer": "Treemonisha was composed by Scott Joplin.",
+   "correct": true
+  }
+ ]
+}

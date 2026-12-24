@@ -1,0 +1,222 @@
+[
+ {
+  "query": "python",
+  "split": "dev",
+  "senses": [
+   {
+    "preference": "computer programming",
+    "titles": [
+     "Python (programming language)",
+     "CPython",
+     "Pip (package manager)"
+    ]
+   },
+   {
+    "preference": "snakes and reptiles",
+    "titles": [
+     "Burmese python",
+     "Ball python",
+     "Reticulated python"
+    ]
+   }
+  ]
+ },
+ {
+  "query": "jaguar",
+  "split": "dev",
+  "senses": [
+   {
+    "preference": "wild animals",
+    "titles": [
+     "Jaguar",
+     "Jaguarundi",
+     "Panthera"
+    ]
+   },
+   {
+    "preference": "classic cars",
+    "titles": [
+     "Jaguar Cars",
+     "Jaguar E-Type",
+     "Jaguar XK"
+    ]
+   }
+  ]
+ },
+ {
+  "query": "mercury",
+  "split": "test",
+  "senses": [
+   {
+    "preference": "space exploration",
+    "titles": [
+     "Mercury (planet)",
+     "MESSENGER",
+     "BepiColombo"
+    ]
+   },
+   {
+    "preference": "chemistry and toxic substances",
+    "titles": [
+     "Mercury (element)",
+     "Mercury poisoning",
+     "Amalgam (chemistry)"
+    ]
+   }
+  ]
+ },
+ {
+  "query": "apple",
+  "split": "test",
+  "senses": [
+   {
+    "preference": "gardening and cooking",
+    "titles": [
+     "Apple",
+     "Granny Smith",
+     "Apple cider"
+    ]
+   },
+   {
+    "preference": "computers and gadgets",
+    "titles": [
+     "Apple Inc.",
+     "MacBook Pro",
+     "IPhone"
+    ]
+   }
+  ]
+ },
+ {
+  "query": "crane",
+  "split": "test",
+  "senses": [
+   {
+    "preference": "birdwatching",
+    "titles": [
+     "Crane (bird)",
+     "Whooping crane",
+     "Sandhill crane"
+    ]
+   },
+   {
+    "preference": "construction equipment",
+    "titles": [
+     "Crane (machine)",
+     "Gantry crane",
+     "Container crane"
+    ]
+   }
+  ]
+ },
+ {
+  "query": "bass",
+  "split": "test",
+  "senses": [
+   {
+    "preference": "playing music",
+    "titles": [
+     "Bass guitar",
+     "Double bass",
+     "Slapping (music)"
+    ]
+   },
+   {
+    "preference": "fishing",
+    "titles": [
+     "Largemouth bass",
+     "Smallmouth bass",
+     "Striped bass"
+    ]
+   }
+  ]
+ },
+ {
+  "query": "saturn",
+  "split": "test",
+  "senses": [
+   {
+    "preference": "astronomy",
+    "titles": [
+     "Saturn",
+     "Rings of Saturn",
+     "Titan (moon)"
+    ]
+   },
+   {
+    "preference": "cars",
+    "titles": [
+     "Saturn Corporation",
+     "Saturn Vue",
+     "Saturn Ion"
+    ]
+   }
+  ]
+ },
+ {
+  "query": "seal",
+  "split": "test",
+  "senses": [
+   {
+    "preference": "ocean wildlife",
+    "titles": [
+     "Harbor seal",
+     "Elephant seal",
+     "Leopard seal"
+    ]
+   },
+   {
+    "preference": "official documents and history",
+    "titles": [
+     "Seal (emblem)",
+     "Great Seal of the United States",
+     "Seal (East Asia)"
+    ]
+   }
+  ]
+ },
+ {
+  "query": "java",
+  "split": "test",
+  "senses": [
+   {
+    "preference": "software development",
+    "titles": [
+     "Java (programming language)",
+     "Java virtual machine",
+     "JavaScript"
+    ]
+   },
+   {
+    "preference": "travel in Southeast Asia",
+    "titles": [
+     "Java",
+     "Borobudur",
+     "Mount Merapi"
+    ]
+   }
+  ]
+ },
+ {
+  "query": "football",
+  "split": "test",
+  "senses": [
+   {
+    "preference": "the NFL",
+    "titles": [
+     "American football",
+     "Super Bowl",
+     "Quarterback"
+    ]
+   },
+   {
+    "preference": "European soccer",
+    "titles": [
+     "Association football",
+     "FIFA World Cup",
+     "Premier League"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,187 @@
+{
+ "part": "checker",
+ "split": "dev",
+ "model": "qwen2.5:7b-instruct",
+ "embed_model": "nomic-embed-text",
+ "run_at": "2026-12-23T17:49:36-0800",
+ "seconds": 32.7,
+ "summary": {
+  "pairs": 10,
+  "skipped": 0,
+  "false_claims_flagged": 10,
+  "false_claims_flagged_by_number_rule": 2,
+  "true_claims_passed": 10
+ },
+ "rows": [
+  {
+   "id": 1,
+   "evidence": "The two ships were almost parallel to each other, when Imo suddenly sent out three signal blasts, indicating the ship was reversing its engines. The combination of the cargoless ship's height in the water and the transverse thrust of her right-hand propeller caused the ship's head to swing into Mont-Blanc. Imo's prow pushed into the No. 1 hold of Mont Blanc, on her starboard side. The collision occurred at 8:45 am. The damage to Mont Blanc was not severe, but barrels of deck cargo toppled and broke open. This flooded the deck with benzol that quickly flowed into the hold. As Imo's engines kicked in, she disengaged, which created sparks inside Mont-Blanc's hull.",
+   "version": "revision 1390193083",
+   "true_claim": {
+    "claim": "SS Mont-Blanc collided with the ship SS Imo.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "The two ships were almost parallel to each other, when Imo suddenly sent out three signal blasts, indicating the ship was reversing its engines. The combination of the cargoless ship's height in the water and the transverse thrust of her right-hand propeller caused the ship's head to swing into Mont-Blanc."
+   },
+   "false_claim": {
+    "claim": "SS Mont-Blanc collided with the ship RMS Olympic.",
+    "status": "unsupported",
+    "quote": "The two ships were almost parallel to each other, when Imo suddenly sent out three signal blasts, indicating the ship was reversing its engines.",
+    "reason": "the source does not state this"
+   }
+  },
+  {
+   "id": 2,
+   "evidence": "The Sydney Opera House is a multi-venue performing arts centre in Sydney, New South Wales, Australia. Located on the foreshore of Sydney Harbour, it is widely regarded as one of the world's most famous and distinctive buildings, and a masterpiece of 20th-century architecture. Designed by Danish architect Jørn Utzon and completed by an Australian architectural team headed by Peter Hall, the building was formally opened by Queen Elizabeth II on 20 October 1973, 16 years after Utzon's 1957 selection as winner of an international design competition. The Government of New South Wales, led by the premier, Joseph Cahill, authorised work to begin in 1958 with Utzon directing construction. The government's decision to build Utzon's design is often overshadowed by circumstances that followed, including cost and scheduling overruns as well as the architect's ultimate resignation.",
+   "version": "revision 1391414852",
+   "true_claim": {
+    "claim": "The Sydney Opera House was designed by Jørn Utzon.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "Designed by Danish architect Jørn Utzon"
+   },
+   "false_claim": {
+    "claim": "The Sydney Opera House was designed by Alvar Aalto.",
+    "status": "unsupported",
+    "quote": "Designed by Danish architect Jørn Utzon and completed by an Australian architectural team headed by Peter Hall,",
+    "reason": "the source contradicts this"
+   }
+  },
+  {
+   "id": 3,
+   "evidence": "Vasa (previously Wasa) (Swedish pronunciation: [²vɑːsa] ) is a Swedish warship built between 1626 and 1628. The ship sank after sailing roughly 1,300 m (1,400 yd) into her maiden voyage on 10 August 1628. She fell into obscurity after most of her valuable bronze cannons were salvaged in the 17th century, until she was located again in the late 1950s in a busy shipping area in Stockholm harbor. The ship was salvaged with a largely intact hull in 1961 after spending 333 years on the seabed. She was housed in a temporary museum called Wasavarvet (\"The Vasa Shipyard\") until 1988 and then moved permanently to the Vasa Museum in the Royal National City Park in Stockholm.",
+   "version": "revision 1392642203",
+   "true_claim": {
+    "claim": "The warship Vasa sank in 1628.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "The ship sank after sailing roughly 1,300 m (1,400 yd) into her maiden voyage on 10 August 1628."
+   },
+   "false_claim": {
+    "claim": "The warship Vasa sank in 1682.",
+    "status": "unsupported",
+    "quote": "",
+    "reason": "number not in the cited source: 1682"
+   }
+  },
+  {
+   "id": 4,
+   "evidence": "Socotra  locally known as Saqatri, is an island in the Indian Ocean that is part of Yemen. It is situated between the Gulf of Aden, the Guardafui Channel and the Arabian Sea, and lies near major shipping routes. The largest of the six islands in the Socotra archipelago, it comprises around 95% of the landmass of the archipelago. It lies 380 kilometres (205 nautical miles) south of the Arabian Peninsula and 232 km (125 nmi) east of the Horn of Africa. The inhabitants of the island are called Soqotrans, and they speak Arabic and Soqotri. Socotra is unusual in hosting a large number of species that are endemic; a third of its plant life is found nowhere else on Earth.",
+   "version": "revision 1392550052",
+   "true_claim": {
+    "claim": "Socotra belongs to Yemen.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "Socotra  locally known as Saqatri, is an island in the Indian Ocean that is part of Yemen."
+   },
+   "false_claim": {
+    "claim": "Socotra belongs to Oman.",
+    "status": "unsupported",
+    "quote": "It is situated between the Gulf of Aden, the Guardafui Channel and the Arabian Sea, and lies near major shipping routes. The largest of the six islands in the Socotra archipelago, it comprises around 95% of the landmass of the archipelago. It lies 380 kilometres (205 nautical miles) south of the Arabian Peninsula and 232 km (125 nmi) east of the Horn of Africa.",
+    "reason": "the source does not state this"
+   }
+  },
+  {
+   "id": 5,
+   "evidence": "However, Kwolek persuaded the technician, Charles Smullen, who ran the spinneret, to test her solution, and was amazed to find that the fiber did not break, unlike nylon. Her supervisor and her laboratory director understood the significance of her discovery and a new field of polymer chemistry quickly arose. By 1971, modern Kevlar was introduced. However, Kwolek was not very involved in developing the applications of Kevlar. In 1971, Lester Shubin, who was then the director of Science and Technology for the National Institute for Law Enforcement and Criminal Justice, suggested using Kevlar to replace nylon in bullet-proof vests. Prior to the introduction of Kevlar, flak jackets made of nylon had provided much more limited protection to users.",
+   "version": "revision 1391277316",
+   "true_claim": {
+    "claim": "Kevlar was invented by Stephanie Kwolek.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "However, Kwolek persuaded the technician, Charles Smullen, who ran the spinneret, to test her solution, and was amazed to find that the fiber did not break, unlike nylon."
+   },
+   "false_claim": {
+    "claim": "Kevlar was invented by Roy Plunkett.",
+    "status": "unsupported",
+    "quote": "However, Kwolek persuaded the technician, Charles Smullen, who ran the spinneret, to test her solution, and was amazed to find that the fiber did not break, unlike nylon.",
+    "reason": "the source does not state this"
+   }
+  },
+  {
+   "id": 6,
+   "evidence": "Lamarr's most successful film was the religious epic Samson and Delilah (1949). She also acted on television before the release of her final film in 1958. She was honored with a star on the Hollywood Walk of Fame in 1960. At the beginning of World War II, along with composer George Antheil, Lamarr invented a radio guidance system for Allied torpedoes that used spread spectrum and frequency hopping technology to defeat the threat of radio jamming by the Axis powers. This approach, conceptualized as a \"Secret Communication System\", was intended to provide secure, jam-resistant communication for weapon guidance by spreading the signal across multiple frequencies. Similar technology was used in operational systems only beginning in 1962, which was well after World War II and three years after the expiry of the Lamarr–Antheil patent.",
+   "version": "revision 1392325692",
+   "true_claim": {
+    "claim": "Hedy Lamarr worked on the torpedo guidance system with George Antheil.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "At the beginning of World War II, along with composer George Antheil, Lamarr invented a radio guidance system for Allied torpedoes that used spread spectrum and frequency hopping technology to defeat the threat of radio jamming by the Axis powers."
+   },
+   "false_claim": {
+    "claim": "Hedy Lamarr worked on the torpedo guidance system with Howard Hughes.",
+    "status": "unsupported",
+    "quote": "At the beginning of World War II, along with composer George Antheil, Lamarr invented a radio guidance system for Allied torpedoes that used spread spectrum and frequency hopping technology to defeat the threat of radio jamming by the Axis powers.",
+    "reason": "the source contradicts this"
+   }
+  },
+  {
+   "id": 7,
+   "evidence": "The 1940 Tacoma Narrows Bridge, the first bridge at this location, was a suspension bridge in the U.S. state of Washington that spanned the Tacoma Narrows strait of Puget Sound between Tacoma and the Kitsap Peninsula. It opened to traffic on July 1, 1940, and dramatically collapsed into Puget Sound on November 7 of the same year. The bridge's collapse has been described as \"spectacular\" and in subsequent decades \"has attracted the attention of engineers, physicists, and mathematicians\". Throughout its short existence, it was the world's third-longest suspension bridge by main span, behind the Golden Gate Bridge and the George Washington Bridge. Construction began in September 1938. From the time the deck was built, it began to move vertically in windy conditions, so construction workers nicknamed the bridge \"Galloping Gertie\".",
+   "version": "revision 1386041407",
+   "true_claim": {
+    "claim": "The original Tacoma Narrows Bridge collapsed in 1940.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "It opened to traffic on July 1, 1940, and dramatically collapsed into Puget Sound on November 7 of the same year."
+   },
+   "false_claim": {
+    "claim": "The original Tacoma Narrows Bridge collapsed in 1950.",
+    "status": "unsupported",
+    "quote": "",
+    "reason": "number not in the cited source: 1950"
+   }
+  },
+  {
+   "id": 8,
+   "evidence": "The Great Molasses Flood, also known as the Boston Molasses Disaster, was a disaster that occurred on January 15, 1919, in the North End neighborhood of Boston, Massachusetts. A large storage tank filled with 2.3 million U.S. gallons (8,700 cubic meters) of molasses, weighing approximately 13,000 short tons (12,000 metric tons) burst, and the resultant wave of molasses rushed through the streets at an estimated 35 miles per hour (56 kilometers per hour), killing 21 and injuring 150 people. Following a two-week long cleanup effort, the event entered local folklore and residents reported for decades afterwards that the area still smelled of molasses on hot summer days. Molasses can be fermented to produce ethanol, the active ingredient in alcoholic beverages and a key component in munitions.",
+   "version": "revision 1390523877",
+   "true_claim": {
+    "claim": "The Great Molasses Flood happened in Boston.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "The Great Molasses Flood, also known as the Boston Molasses Disaster, was a disaster that occurred on January 15, 1919, in the North End neighborhood of Boston, Massachusetts."
+   },
+   "false_claim": {
+    "claim": "The Great Molasses Flood happened in Baltimore.",
+    "status": "unsupported",
+    "quote": "The Great Molasses Flood, also known as the Boston Molasses Disaster, was a disaster that occurred on January 15, 1919, in the North End neighborhood of Boston, Massachusetts.",
+    "reason": "the source contradicts this"
+   }
+  },
+  {
+   "id": 9,
+   "evidence": "The two moons of Mars are Phobos and Deimos. They are irregular in shape. Both were discovered by American astronomer Asaph Hall in August 1877 and are named after the Greek mythological twin characters Phobos (fear and panic) and Deimos (terror and dread) who accompanied their father Ares (Mars in Roman mythology, hence the name of the planet) into battle. Compared to the Earth's Moon, the moons Phobos and Deimos are very small. Phobos has a diameter of 22.2 km (13.8 mi) and a mass of 1.08×1016 kg, while Deimos measures 12.6 km (7.8 mi) across, with a mass of 1.5×1015 kg. Phobos orbits closer to Mars, with a semi-major axis of 9,377 km (5,827 mi) and an orbital period of 7.66 hours; while Deimos orbits farther with a semi-major axis of 23,460 km (14,580 mi) and an orbital period of 30.35 hours.",
+   "version": "revision 1386823204",
+   "true_claim": {
+    "claim": "The moons of Mars were discovered by Asaph Hall.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "Both were discovered by American astronomer Asaph Hall in August 1877"
+   },
+   "false_claim": {
+    "claim": "The moons of Mars were discovered by William Herschel.",
+    "status": "unsupported",
+    "quote": "They are named after the Greek mythological twin characters Phobos (fear and panic) and Deimos (terror and dread) who accompanied their father Ares (Mars in Roman mythology, hence the name of the planet) into battle. Both were discovered by American astronomer Asaph Hall in August 1877",
+    "reason": "the source contradicts this"
+   }
+  },
+  {
+   "id": 10,
+   "evidence": "The Left Hand of Darkness is a science fiction novel by the American writer Ursula K. Le Guin. Published in 1969, it established Le Guin's status as a major author of science fiction. The novel is set in the fictional universe of the Hainish Cycle, a series of novels and short stories by Le Guin, which she introduced in the 1964 short story \"The Dowry of Angyar\". It was fourth in writing sequence among the Hainish novels, preceded by City of Illusions and followed by The Word for World Is Forest. The novel follows the story of Genly Ai, a human native of Terra, who is sent to the planet of Gethen as an envoy of the Ekumen, a loose confederation of planets.",
+   "version": "revision 1391006351",
+   "true_claim": {
+    "claim": "The Left Hand of Darkness was written by Ursula K. Le Guin.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "The Left Hand of Darkness is a science fiction novel by the American writer Ursula K. Le Guin."
+   },
+   "false_claim": {
+    "claim": "The Left Hand of Darkness was written by Octavia Butler.",
+    "status": "unsupported",
+    "quote": "The Left Hand of Darkness is a science fiction novel by the American writer Ursula K. Le Guin.",
+    "reason": "the source contradicts this"
+   }
+  }
+ ]
+}

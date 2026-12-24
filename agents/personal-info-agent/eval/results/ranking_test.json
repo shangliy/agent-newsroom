@@ -1,0 +1,257 @@
+{
+ "part": "ranking",
+ "split": "test",
+ "model": "qwen2.5:7b-instruct",
+ "embed_model": "nomic-embed-text",
+ "run_at": "2026-12-23T18:10:13-0800",
+ "seconds": 7.2,
+ "summary": {
+  "cases": 16,
+  "slots": 48,
+  "popularity": 24,
+  "relevance_only": 24,
+  "with_memory": 33
+ },
+ "rows": [
+  {
+   "query": "mercury",
+   "preference": "space exploration",
+   "order": [
+    "Mercury (planet)",
+    "Mercury (element)",
+    "MESSENGER",
+    "Mercury poisoning",
+    "BepiColombo",
+    "Amalgam (chemistry)"
+   ],
+   "popularity": 2,
+   "relevance_only": 1,
+   "with_memory": 2
+  },
+  {
+   "query": "mercury",
+   "preference": "chemistry and toxic substances",
+   "order": [
+    "Mercury (element)",
+    "Mercury poisoning",
+    "Mercury (planet)",
+    "Amalgam (chemistry)",
+    "MESSENGER",
+    "BepiColombo"
+   ],
+   "popularity": 1,
+   "relevance_only": 2,
+   "with_memory": 2
+  },
+  {
+   "query": "apple",
+   "preference": "gardening and cooking",
+   "order": [
+    "Apple Inc.",
+    "Apple",
+    "IPhone",
+    "MacBook Pro",
+    "Apple cider",
+    "Granny Smith"
+   ],
+   "popularity": 1,
+   "relevance_only": 1,
+   "with_memory": 1
+  },
+  {
+   "query": "apple",
+   "preference": "computers and gadgets",
+   "order": [
+    "Apple Inc.",
+    "MacBook Pro",
+    "IPhone",
+    "Apple",
+    "Apple cider",
+    "Granny Smith"
+   ],
+   "popularity": 2,
+   "relevance_only": 2,
+   "with_memory": 3
+  },
+  {
+   "query": "crane",
+   "preference": "birdwatching",
+   "order": [
+    "Crane (bird)",
+    "Crane (machine)",
+    "Sandhill crane",
+    "Gantry crane",
+    "Whooping crane",
+    "Container crane"
+   ],
+   "popularity": 3,
+   "relevance_only": 1,
+   "with_memory": 2
+  },
+  {
+   "query": "crane",
+   "preference": "construction equipment",
+   "order": [
+    "Crane (machine)",
+    "Gantry crane",
+    "Container crane",
+    "Crane (bird)",
+    "Sandhill crane",
+    "Whooping crane"
+   ],
+   "popularity": 0,
+   "relevance_only": 2,
+   "with_memory": 3
+  },
+  {
+   "query": "bass",
+   "preference": "playing music",
+   "order": [
+    "Double bass",
+    "Bass guitar",
+    "Slapping (music)",
+    "Striped bass",
+    "Smallmouth bass",
+    "Largemouth bass"
+   ],
+   "popularity": 2,
+   "relevance_only": 2,
+   "with_memory": 3
+  },
+  {
+   "query": "bass",
+   "preference": "fishing",
+   "order": [
+    "Bass guitar",
+    "Double bass",
+    "Striped bass",
+    "Smallmouth bass",
+    "Largemouth bass",
+    "Slapping (music)"
+   ],
+   "popularity": 1,
+   "relevance_only": 1,
+   "with_memory": 1
+  },
+  {
+   "query": "saturn",
+   "preference": "astronomy",
+   "order": [
+    "Saturn",
+    "Saturn Corporation",
+    "Rings of Saturn",
+    "Titan (moon)",
+    "Saturn Ion",
+    "Saturn Vue"
+   ],
+   "popularity": 3,
+   "relevance_only": 1,
+   "with_memory": 2
+  },
+  {
+   "query": "saturn",
+   "preference": "cars",
+   "order": [
+    "Saturn Corporation",
+    "Saturn Ion",
+    "Saturn",
+    "Saturn Vue",
+    "Rings of Saturn",
+    "Titan (moon)"
+   ],
+   "popularity": 0,
+   "relevance_only": 2,
+   "with_memory": 2
+  },
+  {
+   "query": "seal",
+   "preference": "ocean wildlife",
+   "order": [
+    "Elephant seal",
+    "Seal (emblem)",
+    "Harbor seal",
+    "Leopard seal",
+    "Great Seal of the United States",
+    "Seals in the Sinosphere"
+   ],
+   "popularity": 2,
+   "relevance_only": 2,
+   "with_memory": 2
+  },
+  {
+   "query": "seal",
+   "preference": "official documents and history",
+   "order": [
+    "Seal (emblem)",
+    "Seals in the Sinosphere",
+    "Great Seal of the United States",
+    "Harbor seal",
+    "Elephant seal",
+    "Leopard seal"
+   ],
+   "popularity": 1,
+   "relevance_only": 1,
+   "with_memory": 3
+  },
+  {
+   "query": "java",
+   "preference": "software development",
+   "order": [
+    "Java (programming language)",
+    "JavaScript",
+    "Java",
+    "Java virtual machine",
+    "Borobudur",
+    "Mount Merapi"
+   ],
+   "popularity": 2,
+   "relevance_only": 2,
+   "with_memory": 2
+  },
+  {
+   "query": "java",
+   "preference": "travel in Southeast Asia",
+   "order": [
+    "Java",
+    "Java (programming language)",
+    "Java virtual machine",
+    "JavaScript",
+    "Borobudur",
+    "Mount Merapi"
+   ],
+   "popularity": 1,
+   "relevance_only": 1,
+   "with_memory": 1
+  },
+  {
+   "query": "football",
+   "preference": "the NFL",
+   "order": [
+    "American football",
+    "Association football",
+    "Quarterback",
+    "Super Bowl",
+    "Premier League",
+    "FIFA World Cup"
+   ],
+   "popularity": 0,
+   "relevance_only": 2,
+   "with_memory": 2
+  },
+  {
+   "query": "football",
+   "preference": "European soccer",
+   "order": [
+    "Association football",
+    "American football",
+    "Premier League",
+    "FIFA World Cup",
+    "Quarterback",
+    "Super Bowl"
+   ],
+   "popularity": 3,
+   "relevance_only": 1,
+   "with_memory": 2
+  }
+ ]
+}
