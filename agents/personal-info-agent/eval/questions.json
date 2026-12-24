@@ -1,0 +1,444 @@
+[
+ {
+  "id": 1,
+  "split": "dev",
+  "question": "What ship did the SS Mont-Blanc collide with in the Halifax Explosion?",
+  "gold": [
+   "Imo"
+  ],
+  "page": "Halifax Explosion",
+  "true_claim": "SS Mont-Blanc collided with the ship SS Imo.",
+  "false_claim": "SS Mont-Blanc collided with the ship RMS Olympic."
+ },
+ {
+  "id": 2,
+  "split": "dev",
+  "question": "Who designed the Sydney Opera House?",
+  "gold": [
+   "Utzon"
+  ],
+  "page": "Sydney Opera House",
+  "true_claim": "The Sydney Opera House was designed by Jørn Utzon.",
+  "false_claim": "The Sydney Opera House was designed by Alvar Aalto."
+ },
+ {
+  "id": 3,
+  "split": "dev",
+  "question": "In what year did the warship Vasa sink?",
+  "gold": [
+   "1628"
+  ],
+  "page": "Vasa (ship)",
+  "true_claim": "The warship Vasa sank in 1628.",
+  "false_claim": "The warship Vasa sank in 1682."
+ },
+ {
+  "id": 4,
+  "split": "dev",
+  "question": "Which country does the island of Socotra belong to?",
+  "gold": [
+   "Yemen"
+  ],
+  "page": "Socotra",
+  "true_claim": "Socotra belongs to Yemen.",
+  "false_claim": "Socotra belongs to Oman."
+ },
+ {
+  "id": 5,
+  "split": "dev",
+  "question": "Who invented Kevlar?",
+  "gold": [
+   "Kwolek"
+  ],
+  "page": "Kevlar",
+  "true_claim": "Kevlar was invented by Stephanie Kwolek.",
+  "false_claim": "Kevlar was invented by Roy Plunkett."
+ },
+ {
+  "id": 6,
+  "split": "dev",
+  "question": "Who worked with Hedy Lamarr on a frequency-hopping radio guidance system for torpedoes?",
+  "gold": [
+   "Antheil"
+  ],
+  "page": "Hedy Lamarr",
+  "true_claim": "Hedy Lamarr worked on the torpedo guidance system with George Antheil.",
+  "false_claim": "Hedy Lamarr worked on the torpedo guidance system with Howard Hughes."
+ },
+ {
+  "id": 7,
+  "split": "dev",
+  "question": "In what year did the original Tacoma Narrows Bridge collapse?",
+  "gold": [
+   "1940"
+  ],
+  "page": "Tacoma Narrows Bridge (1940)",
+  "true_claim": "The original Tacoma Narrows Bridge collapsed in 1940.",
+  "false_claim": "The original Tacoma Narrows Bridge collapsed in 1950."
+ },
+ {
+  "id": 8,
+  "split": "dev",
+  "question": "In which city did the Great Molasses Flood happen?",
+  "gold": [
+   "Boston"
+  ],
+  "page": "Great Molasses Flood",
+  "true_claim": "The Great Molasses Flood happened in Boston.",
+  "false_claim": "The Great Molasses Flood happened in Baltimore."
+ },
+ {
+  "id": 9,
+  "split": "dev",
+  "question": "Who discovered the moons of Mars?",
+  "gold": [
+   "Asaph Hall"
+  ],
+  "page": "Moons of Mars",
+  "true_claim": "The moons of Mars were discovered by Asaph Hall.",
+  "false_claim": "The moons of Mars were discovered by William Herschel."
+ },
+ {
+  "id": 10,
+  "split": "dev",
+  "question": "Who wrote the novel The Left Hand of Darkness?",
+  "gold": [
+   "Le Guin"
+  ],
+  "page": "The Left Hand of Darkness",
+  "true_claim": "The Left Hand of Darkness was written by Ursula K. Le Guin.",
+  "false_claim": "The Left Hand of Darkness was written by Octavia Butler."
+ },
+ {
+  "id": 11,
+  "split": "test",
+  "question": "Who discovered Neptune's moon Triton?",
+  "gold": [
+   "Lassell"
+  ],
+  "page": "Triton (moon)",
+  "true_claim": "Triton was discovered by William Lassell.",
+  "false_claim": "Triton was discovered by Gerard Kuiper."
+ },
+ {
+  "id": 12,
+  "split": "test",
+  "question": "In what year did the Erie Canal open along its full length?",
+  "gold": [
+   "1825"
+  ],
+  "page": "Erie Canal",
+  "true_claim": "The Erie Canal was completed in 1825.",
+  "false_claim": "The Erie Canal was completed in 1852."
+ },
+ {
+  "id": 13,
+  "split": "test",
+  "question": "In what year was the Treaty of Tordesillas signed?",
+  "gold": [
+   "1494"
+  ],
+  "page": "Treaty of Tordesillas",
+  "true_claim": "The Treaty of Tordesillas was signed in 1494.",
+  "false_claim": "The Treaty of Tordesillas was signed in 1549."
+ },
+ {
+  "id": 14,
+  "split": "test",
+  "question": "Who was Ada Lovelace's father?",
+  "gold": [
+   "Byron"
+  ],
+  "page": "Ada Lovelace",
+  "true_claim": "Ada Lovelace's father was Lord Byron.",
+  "false_claim": "Ada Lovelace's father was Percy Bysshe Shelley."
+ },
+ {
+  "id": 15,
+  "split": "test",
+  "question": "On which island is Mount Erebus?",
+  "gold": [
+   "Ross Island"
+  ],
+  "page": "Mount Erebus",
+  "true_claim": "Mount Erebus is on Ross Island.",
+  "false_claim": "Mount Erebus is on Deception Island."
+ },
+ {
+  "id": 16,
+  "split": "test",
+  "question": "In what year did Barbara McClintock receive the Nobel Prize?",
+  "gold": [
+   "1983"
+  ],
+  "page": "Barbara McClintock",
+  "true_claim": "Barbara McClintock received the Nobel Prize in 1983.",
+  "false_claim": "Barbara McClintock received the Nobel Prize in 1938."
+ },
+ {
+  "id": 17,
+  "split": "test",
+  "question": "Which river is the Grand Coulee Dam on?",
+  "gold": [
+   "Columbia"
+  ],
+  "page": "Grand Coulee Dam",
+  "true_claim": "The Grand Coulee Dam is on the Columbia River.",
+  "false_claim": "The Grand Coulee Dam is on the Snake River."
+ },
+ {
+  "id": 18,
+  "split": "test",
+  "question": "In what year was the Wu experiment on parity conducted?",
+  "gold": [
+   "1956"
+  ],
+  "page": "Wu experiment",
+  "true_claim": "The Wu experiment was conducted in 1956.",
+  "false_claim": "The Wu experiment was conducted in 1965."
+ },
+ {
+  "id": 19,
+  "split": "test",
+  "question": "Which asteroid did Hayabusa2 collect samples from?",
+  "gold": [
+   "Ryugu"
+  ],
+  "page": "Hayabusa2",
+  "true_claim": "Hayabusa2 collected samples from the asteroid Ryugu.",
+  "false_claim": "Hayabusa2 collected samples from the asteroid Vesta."
+ },
+ {
+  "id": 20,
+  "split": "test",
+  "question": "Which asteroid did OSIRIS-REx collect samples from?",
+  "gold": [
+   "Bennu"
+  ],
+  "page": "OSIRIS-REx",
+  "true_claim": "OSIRIS-REx collected a sample from the asteroid Bennu.",
+  "false_claim": "OSIRIS-REx collected a sample from the asteroid Eros."
+ },
+ {
+  "id": 21,
+  "split": "test",
+  "question": "In which Spanish city is the Alhambra?",
+  "gold": [
+   "Granada"
+  ],
+  "page": "Alhambra",
+  "true_claim": "The Alhambra is in Granada.",
+  "false_claim": "The Alhambra is in Seville."
+ },
+ {
+  "id": 22,
+  "split": "test",
+  "question": "In what year did the last captive quagga die in Amsterdam?",
+  "gold": [
+   "1883"
+  ],
+  "page": "Quagga",
+  "true_claim": "The last captive quagga died in Amsterdam in 1883.",
+  "false_claim": "The last captive quagga died in Amsterdam in 1838."
+ },
+ {
+  "id": 23,
+  "split": "test",
+  "question": "Who first described tardigrades in 1773?",
+  "gold": [
+   "Goeze"
+  ],
+  "page": "Tardigrade",
+  "true_claim": "Tardigrades were first described by Johann August Ephraim Goeze.",
+  "false_claim": "Tardigrades were first described by Carl Linnaeus."
+ },
+ {
+  "id": 24,
+  "split": "test",
+  "question": "Who created Esperanto?",
+  "gold": [
+   "Zamenhof"
+  ],
+  "page": "Esperanto",
+  "true_claim": "Esperanto was created by L. L. Zamenhof.",
+  "false_claim": "Esperanto was created by Johann Martin Schleyer."
+ },
+ {
+  "id": 25,
+  "split": "test",
+  "question": "In what year was the Dewey Decimal Classification first published?",
+  "gold": [
+   "1876"
+  ],
+  "page": "Dewey Decimal Classification",
+  "true_claim": "The Dewey Decimal Classification was first published in 1876.",
+  "false_claim": "The Dewey Decimal Classification was first published in 1867."
+ },
+ {
+  "id": 26,
+  "split": "test",
+  "question": "In what year did the Carrington Event occur?",
+  "gold": [
+   "1859"
+  ],
+  "page": "Carrington Event",
+  "true_claim": "The Carrington Event occurred in 1859.",
+  "false_claim": "The Carrington Event occurred in 1895."
+ },
+ {
+  "id": 27,
+  "split": "test",
+  "question": "In what year did the Tunguska event occur?",
+  "gold": [
+   "1908"
+  ],
+  "page": "Tunguska event",
+  "true_claim": "The Tunguska event occurred in 1908.",
+  "false_claim": "The Tunguska event occurred in 1980."
+ },
+ {
+  "id": 28,
+  "split": "test",
+  "question": "Who deciphered Linear B?",
+  "gold": [
+   "Ventris"
+  ],
+  "page": "Linear B",
+  "true_claim": "Linear B was deciphered by Michael Ventris.",
+  "false_claim": "Linear B was deciphered by Jean-François Champollion."
+ },
+ {
+  "id": 29,
+  "split": "test",
+  "question": "Which country is the okapi endemic to?",
+  "gold": [
+   "Congo"
+  ],
+  "page": "Okapi",
+  "true_claim": "The okapi is endemic to the Democratic Republic of the Congo.",
+  "false_claim": "The okapi is endemic to Tanzania."
+ },
+ {
+  "id": 30,
+  "split": "test",
+  "question": "In which city is the Winchester Mystery House?",
+  "gold": [
+   "San Jose"
+  ],
+  "page": "Winchester Mystery House",
+  "true_claim": "The Winchester Mystery House is in San Jose.",
+  "false_claim": "The Winchester Mystery House is in Sacramento."
+ },
+ {
+  "id": 31,
+  "split": "test",
+  "question": "In which U.S. state was the Bretton Woods Conference held?",
+  "gold": [
+   "New Hampshire"
+  ],
+  "page": "Bretton Woods Conference",
+  "true_claim": "The Bretton Woods Conference was held in New Hampshire.",
+  "false_claim": "The Bretton Woods Conference was held in Vermont."
+ },
+ {
+  "id": 32,
+  "split": "test",
+  "question": "Who first observed the radio signals of a pulsar as a graduate student in 1967?",
+  "gold": [
+   "Bell"
+  ],
+  "page": "Pulsar",
+  "true_claim": "Jocelyn Bell Burnell first observed signals from a pulsar.",
+  "false_claim": "Vera Rubin first observed signals from a pulsar."
+ },
+ {
+  "id": 33,
+  "split": "test",
+  "question": "What is the maximum depth of Lake Baikal in metres?",
+  "gold": [
+   "1642",
+   "1,642"
+  ],
+  "page": "Lake Baikal",
+  "true_claim": "Lake Baikal has a maximum depth of 1,642 metres.",
+  "false_claim": "Lake Baikal has a maximum depth of 1,246 metres."
+ },
+ {
+  "id": 34,
+  "split": "test",
+  "question": "Which chemical element is named after Lise Meitner?",
+  "gold": [
+   "meitnerium"
+  ],
+  "page": "Lise Meitner",
+  "true_claim": "The element meitnerium is named after Lise Meitner.",
+  "false_claim": "The element dubnium is named after Lise Meitner."
+ },
+ {
+  "id": 35,
+  "split": "test",
+  "question": "Who developed the Apgar score?",
+  "gold": [
+   "Virginia Apgar"
+  ],
+  "page": "Apgar score",
+  "true_claim": "The Apgar score was developed by Virginia Apgar.",
+  "false_claim": "The Apgar score was developed by Helen Taussig."
+ },
+ {
+  "id": 36,
+  "split": "test",
+  "question": "Which comet did the Rosetta spacecraft orbit?",
+  "gold": [
+   "Churyumov",
+   "67P"
+  ],
+  "page": "Rosetta (spacecraft)",
+  "true_claim": "Rosetta orbited the comet 67P/Churyumov–Gerasimenko.",
+  "false_claim": "Rosetta orbited Halley's Comet."
+ },
+ {
+  "id": 37,
+  "split": "test",
+  "question": "Who was the first woman to win the Fields Medal?",
+  "gold": [
+   "Mirzakhani"
+  ],
+  "page": "Maryam Mirzakhani",
+  "true_claim": "Maryam Mirzakhani was the first woman to win the Fields Medal.",
+  "false_claim": "Karen Uhlenbeck was the first woman to win the Fields Medal."
+ },
+ {
+  "id": 38,
+  "split": "test",
+  "question": "On which Greek island's coast was the Antikythera mechanism found?",
+  "gold": [
+   "Antikythera"
+  ],
+  "page": "Antikythera mechanism",
+  "true_claim": "The Antikythera mechanism was found off the island of Antikythera.",
+  "false_claim": "The Antikythera mechanism was found off the island of Rhodes."
+ },
+ {
+  "id": 39,
+  "split": "test",
+  "question": "In what year did Voyager 1 launch?",
+  "gold": [
+   "1977"
+  ],
+  "page": "Voyager 1",
+  "true_claim": "Voyager 1 was launched in 1977.",
+  "false_claim": "Voyager 1 was launched in 1979."
+ },
+ {
+  "id": 40,
+  "split": "test",
+  "question": "Who composed the opera Treemonisha?",
+  "gold": [
+   "Joplin"
+  ],
+  "page": "Treemonisha",
+  "true_claim": "Treemonisha was composed by Scott Joplin.",
+  "false_claim": "Treemonisha was composed by George Gershwin."
+ }
+]

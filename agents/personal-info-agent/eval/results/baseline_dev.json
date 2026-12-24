@@ -1,0 +1,64 @@
+{
+ "part": "baseline",
+ "split": "dev",
+ "model": "qwen2.5:7b-instruct",
+ "embed_model": "nomic-embed-text",
+ "run_at": "2026-12-23T17:47:16-0800",
+ "seconds": 4.7,
+ "summary": {
+  "correct": 9,
+  "n": 10
+ },
+ "rows": [
+  {
+   "id": 1,
+   "answer": "The SS Mont-Blanc collided with the SS Imo.",
+   "correct": true
+  },
+  {
+   "id": 2,
+   "answer": "Jørn Utzon designed the Sydney Opera House.",
+   "correct": true
+  },
+  {
+   "id": 3,
+   "answer": "1628",
+   "correct": true
+  },
+  {
+   "id": 4,
+   "answer": "Yemen",
+   "correct": true
+  },
+  {
+   "id": 5,
+   "answer": "Kevlar was invented by Stephanie Kwolek.",
+   "correct": true
+  },
+  {
+   "id": 6,
+   "answer": "George Antheil",
+   "correct": true
+  },
+  {
+   "id": 7,
+   "answer": "1940",
+   "correct": true
+  },
+  {
+   "id": 8,
+   "answer": "Boston",
+   "correct": true
+  },
+  {
+   "id": 9,
+   "answer": "Asa Hall discovered Phobos and Deimos, the known moons of Mars, in 1877.",
+   "correct": false
+  },
+  {
+   "id": 10,
+   "answer": "Ursula K. Le Guin",
+   "correct": true
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Personal information agent</title>
+<style>
+:root{color-scheme:light dark;--line:#8884;--ok:#18794e;--bad:#b42318}
+@media(prefers-color-scheme:dark){:root{--ok:#5fd39b;--bad:#ff9b8f}}
+body{font:16px/1.5 system-ui,sans-serif;max-width:1080px;margin:0 auto;padding:24px 16px}
+h1{font-size:22px;margin:0}h2{font-size:16px;margin:24px 0 8px}.dim{opacity:.7;font-size:14px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px}@media(max-width:800px){main{display:block}}
+form{display:flex;gap:8px;margin:16px 0}input{font:inherit;padding:8px;border:1px solid var(--line);border-radius:6px;min-width:0;flex:1}
+button{font:inherit;padding:8px 14px;border:1px solid var(--line);border-radius:6px;cursor:pointer}
+.claim{border-top:1px solid var(--line);padding:12px 0}.ok{color:var(--ok)}.bad{color:var(--bad)}.tag{font-weight:600;font-size:14px}
+blockquote{margin:6px 0;padding-left:12px;border-left:2px solid var(--line);font-size:14px}
+li{margin:6px 0}ul{padding-left:18px}.pref{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 14px}.pref input{flex:1 1 100%}.pref select{font:inherit}
+</style>
+<h1>Personal information agent</h1><div class="dim">Prototype. Your question is sent to Wikipedia and, for research topics, arXiv. Your preferences stay on this computer.</div>
+<main><section><form id="f"><input id="q" aria-label="Question" placeholder="Ask a question" required maxlength="1000"><button>Ask</button></form>
+<div id="out" aria-live="polite"></div></section>
+<aside><h2>Your preferences</h2><div class="dim">These change the reading order, never the answer.</div><div id="prefs"></div>
+<button id="add">Add</button> <button id="save">Save</button> <span id="msg" class="dim"></span></aside></main>
+<script>
+const $=i=>document.getElementById(i),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const link=(u,t)=>{const a=el('a','',t);if(/^https:\/\//.test(u))a.href=u;a.target='_blank';a.rel='noopener noreferrer';return a};
+const api=async(p,b)=>{const r=await fetch(p,b?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)}:{});const j=await r.json();if(!r.ok)throw Error(j.error);return j};
+function row(p){const d=el('div','pref'),i=el('input');i.value=p.text;i.setAttribute('aria-label','Preference');const s=el('select');s.setAttribute('aria-label','Prefer or avoid');
+ const opts=[['Prefer',1],['Avoid',-1]];if(![1,-1].includes(p.weight))opts.unshift(['Weight '+p.weight,p.weight]);
+ for(const[t,v]of opts){const o=el('option','',t);o.value=v;s.append(o)}s.value=p.weight;const x=el('button','','Remove');x.onclick=()=>d.remove();d.append(i,s,x);$('prefs').append(d)}
+api('/memory').then(m=>m.preferences.forEach(row));
+$('add').onclick=()=>row({text:'',weight:1});
+$('save').onclick=async()=>{try{await api('/memory',{preferences:[...document.querySelectorAll('.pref')].map(d=>({text:d.children[0].value,weight:+d.children[1].value})).filter(p=>p.text.trim())});$('msg').textContent='Saved'}catch(e){$('msg').textContent=e.message}};
+$('f').onsubmit=async e=>{e.preventDefault();const o=$('out'),b=e.submitter||$('f').querySelector('button');b.disabled=true;o.replaceChildren(el('p','dim','Searching and checking sources…'));
+ try{const r=await api('/ask',{question:$('q').value});o.replaceChildren(el('h2','','Answer'));
+ if(!r.answered)o.append(el('p','','The sources found do not answer this question.'));
+ for(const c of r.claims){const d=el('div','claim'),ok=c.status==='supported';d.append(el('div','tag '+(ok?'ok':'bad'),ok?'Supported by source':'Not verified against source'),el('div','',c.text));
+  if(c.quote)d.append(el('blockquote','',c.quote));if(!ok)d.append(el('div','dim','Why: '+c.reason));
+  for(const i of c.sources){const p=r.passages[i-1],s=el('div','dim');s.append(link(p.url,p.title),' · '+p.version);d.append(s)}o.append(d)}
+ o.append(el('h2','','Worth reading next'));const u=el('ul');for(const x of r.recommendations){const l=el('li');l.append(link(x.url,x.title),el('div','dim',x.reason));u.append(l)}o.append(u);
+ for(const x of r.source_errors)o.append(el('p','bad','Source error: '+x));
+ const c=r.cost;o.append(el('p','dim',`${c.total_seconds} s · ${c.prompt_tokens+c.completion_tokens} tokens · ${c.calls} model calls · API fee $${c.api_fee_usd} · ${c.model}`))}
+ catch(x){o.replaceChildren(el('p','bad',x.message))}b.disabled=false};
+</script></html>

@@ -1,0 +1,527 @@
+{
+ "part": "checker",
+ "split": "test",
+ "model": "qwen2.5:7b-instruct",
+ "embed_model": "nomic-embed-text",
+ "run_at": "2026-12-23T18:23:51-0800",
+ "seconds": 816.6,
+ "summary": {
+  "pairs": 30,
+  "skipped": 0,
+  "false_claims_flagged": 30,
+  "false_claims_flagged_by_number_rule": 10,
+  "true_claims_passed": 29
+ },
+ "rows": [
+  {
+   "id": 11,
+   "evidence": "These include a Discovery-class Trident and New Frontiers-class Triton Ocean Worlds Surveyor and Nautilus. Triton was discovered by British astronomer William Lassell on October 10, 1846, just 17 days after the discovery of Neptune. When John Herschel received news of Neptune's discovery, he wrote to Lassell suggesting he search for possible moons. Lassell discovered Triton eight days later. Lassell also claimed for a period to have discovered rings. Although Neptune was later confirmed to have rings, they are so faint and dark that it is not plausible he saw them. A brewer by trade, Lassell spotted Triton with his self-built 61-centimetre-aperture (24 in) metal mirror reflecting telescope (also known as the \"two-foot\" reflector).",
+   "version": "revision 1390461196",
+   "true_claim": {
+    "claim": "Triton was discovered by William Lassell.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "Triton was discovered by British astronomer William Lassell on October 10, 1846, just 17 days after the discovery of Neptune."
+   },
+   "false_claim": {
+    "claim": "Triton was discovered by Gerard Kuiper.",
+    "status": "unsupported",
+    "quote": "Triton was discovered by British astronomer William Lassell on October 10, 1846, just 17 days after the discovery of Neptune.",
+    "reason": "the source contradicts this"
+   }
+  },
+  {
+   "id": 12,
+   "evidence": "The Erie Canal is an historic canal in upstate New York that runs east–west between the Hudson River and Lake Erie. Completed in 1825, the canal was the first navigable waterway connecting the Atlantic Ocean to the upper Great Lakes above Niagara Falls, vastly reducing the costs of transporting people and goods across the Appalachians. The Erie Canal accelerated the settlement of the Great Lakes region, the westward expansion of the United States, and the economic ascendancy of New York state. A canal from the Hudson River to the Great Lakes was first proposed in the 1780s, but a formal survey was not conducted until 1808. The New York State Legislature authorized construction in 1817.",
+   "version": "revision 1392083116",
+   "true_claim": {
+    "claim": "The Erie Canal was completed in 1825.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "Completed in 1825, the canal was the first navigable waterway connecting the Atlantic Ocean to the upper Great Lakes above Niagara Falls, vastly reducing the costs of transporting people and goods across the Appalachians."
+   },
+   "false_claim": {
+    "claim": "The Erie Canal was completed in 1852.",
+    "status": "unsupported",
+    "quote": "",
+    "reason": "number not in the cited source: 1852"
+   }
+  },
+  {
+   "id": 13,
+   "evidence": "The treaty was signed on 7 June 1494, then ratified by Spain on 2 July 1494, by Portugal on 5 September 1494, and by Pope Julius II on 24 January 1506. The other side of the world was divided a few decades later by the Treaty of Zaragoza, signed on 22 April 1529, which specified the antimeridian to the line of demarcation specified in the Treaty of Tordesillas. Portugal and Spain largely respected the treaties, while the Indigenous peoples of the Americas did not acknowledge them. The Treaty of Tordesillas was added by UNESCO to its Memory of the World international register in 2007. Originals of both treaties are kept at the General Archive of the Indies in Spain and at the Torre do Tombo National Archive in Portugal.",
+   "version": "revision 1385163437",
+   "true_claim": {
+    "claim": "The Treaty of Tordesillas was signed in 1494.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "The treaty was signed on 7 June 1494, then ratified by Spain on 2 July 1494, by Portugal on 5 September 1494, and by Pope Julius II on 24 January 1506."
+   },
+   "false_claim": {
+    "claim": "The Treaty of Tordesillas was signed in 1549.",
+    "status": "unsupported",
+    "quote": "",
+    "reason": "number not in the cited source: 1549"
+   }
+  },
+  {
+   "id": 14,
+   "evidence": "On 21 April, Lord Byron signed the deed of separation, although very reluctantly, and left England for good a few days later. Aside from an acrimonious separation, Lady Byron continued throughout her life to make allegations about her husband's immoral behaviour. This set of events made Lovelace infamous in Victorian society. Ada did not have a relationship with her father. He died in April 1824 when she was eight years old. Her mother was the only significant parental figure in her life. Lovelace was not shown the family portrait of her father until her 20th birthday. Lovelace did not have a close relationship with her mother. She was often left in the care of her maternal grandmother Judith, Hon.",
+   "version": "revision 1391368534",
+   "true_claim": {
+    "claim": "Ada Lovelace's father was Lord Byron.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "Ada did not have a relationship with her father. He died in April 1824 when she was eight years old. Her mother was the only significant parental figure in her life."
+   },
+   "false_claim": {
+    "claim": "Ada Lovelace's father was Percy Bysshe Shelley.",
+    "status": "unsupported",
+    "quote": "Ada did not have a relationship with her father. He died in April 1824 when she was eight years old. Her mother was the only significant parental figure in her life.",
+    "reason": "the source does not state this"
+   }
+  },
+  {
+   "id": 15,
+   "evidence": "Mount Erebus () is the southernmost active volcano on Earth, located on Ross Island in the Ross Dependency in Antarctica. With a summit elevation of 3,792 metres (12,441 ft), it is the second most prominent mountain in Antarctica (after Mount Vinson) and the second-highest volcano in Antarctica (after the dormant Mount Sidley). It is the highest point on Ross Island, which is also home to three inactive volcanoes: Mount Terror, Mount Bird, and Mount Terra Nova. It makes Ross Island the sixth-highest island on Earth by highest point. The mountain was named by Captain James Clark Ross in 1841 for his ship, HMS Erebus. The volcano has been active for around 1.3 million years and has a long-lived lava lake in its inner summit crater that has been present since at least the early 1970s.",
+   "version": "revision 1386662018",
+   "true_claim": {
+    "claim": "Mount Erebus is on Ross Island.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "Mount Erebus () is the southernmost active volcano on Earth, located on Ross Island in the Ross Dependency in Antarctica."
+   },
+   "false_claim": {
+    "claim": "Mount Erebus is on Deception Island.",
+    "status": "unsupported",
+    "quote": "Mount Erebus () is the southernmost active volcano on Earth, located on Ross Island in the Ross Dependency in Antarctica.",
+    "reason": "the source contradicts this"
+   }
+  },
+  {
+   "id": 16,
+   "evidence": "Barbara McClintock (June 16, 1902 – September 2, 1992) was an American cytogeneticist who was awarded the 1983 Nobel Prize in Physiology or Medicine. McClintock received her PhD in botany from Cornell University in 1927. There, she started her career as the leader of the development of maize cytogenetics, the focus of her research for the rest of her life. From the late 1920s, McClintock studied chromosomes and how they change during reproduction in maize. She developed the technique for visualizing maize chromosomes and used microscopic analysis to demonstrate many fundamental genetic ideas. One of those ideas was the notion of genetic recombination by crossing-over during meiosis—a mechanism by which chromosomes exchange information.",
+   "version": "revision 1390764824",
+   "true_claim": {
+    "claim": "Barbara McClintock received the Nobel Prize in 1983.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "Barbara McClintock (June 16, 1902 – September 2, 1992) was an American cytogeneticist who was awarded the 1983 Nobel Prize in Physiology or Medicine."
+   },
+   "false_claim": {
+    "claim": "Barbara McClintock received the Nobel Prize in 1938.",
+    "status": "unsupported",
+    "quote": "",
+    "reason": "number not in the cited source: 1938"
+   }
+  },
+  {
+   "id": 17,
+   "evidence": "The Grand Coulee Dam is a concrete gravity dam on the Columbia River in the U.S. state of Washington, built to produce hydroelectric power and provide irrigation water. Constructed between 1933 and 1942, Grand Coulee originally had two powerhouses. The third powerhouse (\"Nat\"), completed in 1974 to increase energy production, makes the Grand Coulee Dam the largest power station in the United States by nameplate capacity at 6,809 MW. The proposal to build the dam was the focus of intense debate during the 1920s between two groups. One group wanted to irrigate the ancient Grand Coulee with a gravity canal while the other pursued a high dam and pumping scheme.",
+   "version": "revision 1390045298",
+   "true_claim": {
+    "claim": "The Grand Coulee Dam is on the Columbia River.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "The Grand Coulee Dam is a concrete gravity dam on the Columbia River in the U.S. state of Washington,"
+   },
+   "false_claim": {
+    "claim": "The Grand Coulee Dam is on the Snake River.",
+    "status": "unsupported",
+    "quote": "The Grand Coulee Dam is a concrete gravity dam on the Columbia River in the U.S. state of Washington,",
+    "reason": "the source contradicts this"
+   }
+  },
+  {
+   "id": 18,
+   "evidence": "The Wu experiment was a particle and nuclear physics experiment conducted in 1956 by the Chinese-American physicist Chien-Shiung Wu in collaboration with the Low Temperature Group of the US National Bureau of Standards. The experiment's purpose was to establish whether conservation of parity, which was previously established in the electromagnetic and strong interactions, also applied to weak interactions. If parity conservation were universal, particle decays governed by the weak interaction would behave similarly to particle decays involving the other interactions. A parity transformation negates the coordinates in a theory, creating a mirror image. If the predictions of the theory are not altered, it is said to \"conserve parity\". Objects spinning clockwise appear to spin counterclockwise in their mirror image.",
+   "version": "revision 1386644542",
+   "true_claim": {
+    "claim": "The Wu experiment was conducted in 1956.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "The Wu experiment was a particle and nuclear physics experiment conducted in 1956 by the Chinese-American physicist Chien-Shiung Wu in collaboration with the Low Temperature Group of the US National Bureau of Standards."
+   },
+   "false_claim": {
+    "claim": "The Wu experiment was conducted in 1965.",
+    "status": "unsupported",
+    "quote": "",
+    "reason": "number not in the cited source: 1965"
+   }
+  },
+  {
+   "id": 19,
+   "evidence": "Hayabusa2 (Japanese: はやぶさ2; lit. 'Peregrine falcon 2') is an asteroid sample-return mission operated by the Japanese state space agency JAXA. It is a successor to the Hayabusa mission, which returned asteroid samples for the first time in June 2010. Hayabusa2 was launched on 3 December 2014 and rendezvoused in space with near-Earth asteroid 162173 Ryugu on 27 June 2018. It surveyed the asteroid for a year and a half and took samples. It left the asteroid in November 2019 and returned the samples to Earth on 5 December 2020 UTC. Its mission was extended through at least 2028, during which it flew by the contact binary asteroid 98943 Torifune in July 2026, and has a planned flyby with the small, rapidly-spinning near-Earth asteroid 2015 BM510 in 2028.",
+   "version": "revision 1390645687",
+   "true_claim": {
+    "claim": "Hayabusa2 collected samples from the asteroid Ryugu.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "It surveyed the asteroid for a year and a half and took samples."
+   },
+   "false_claim": {
+    "claim": "Hayabusa2 collected samples from the asteroid Vesta.",
+    "status": "unsupported",
+    "quote": "Hayabusa2 (Japanese: はやぶさ2; lit. 'Peregrine falcon 2') is an asteroid sample-return mission operated by the Japanese state space agency JAXA. It is a successor to the Hayabusa mission, which returned asteroid samples for the first time in June 2010. Hayabusa2 was launched on 3 December 2014 and rendezvoused in space with near-Earth asteroid 162173 Ryugu on 27 June 2018.",
+    "reason": "the source does not state this"
+   }
+  },
+  {
+   "id": 20,
+   "evidence": "OSIRIS-REx was a NASA asteroid-study and sample-return mission that visited and collected samples from 101955 Bennu, a carbonaceous near-Earth asteroid. The material, returned in September 2023, is expected to enable scientists to learn more about the formation and evolution of the Solar System, its initial stages of planet formation, and the source of organic compounds that led to the formation of life on Earth. Following the completion of the primary OSIRIS-REx (Regolith Explorer) mission, the spacecraft, renamed as OSIRIS-APEX (Apophis Explorer), began a follow-up mission to asteroid 99942 Apophis. OSIRIS-REx was launched on September 8, 2016, flew past Earth on 22 September 2017 and rendezvoused with Bennu on 3 December 2018.",
+   "version": "revision 1389836562",
+   "true_claim": {
+    "claim": "OSIRIS-REx collected a sample from the asteroid Bennu.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "OSIRIS-REx was a NASA asteroid-study and sample-return mission that visited and collected samples from 101955 Bennu, a carbonaceous near-Earth asteroid."
+   },
+   "false_claim": {
+    "claim": "OSIRIS-REx collected a sample from the asteroid Eros.",
+    "status": "unsupported",
+    "quote": "OSIRIS-REx was a NASA asteroid-study and sample-return mission that visited and collected samples from 101955 Bennu, a carbonaceous near-Earth asteroid.",
+    "reason": "the source contradicts this"
+   }
+  },
+  {
+   "id": 21,
+   "evidence": "The Alhambra (, Spanish: [aˈlambɾa]; Arabic: الْحَمْرَاء, romanized: al-ḥamrāʼ ) is a palace and fortress complex located in Granada, Spain. It is one of the most famous monuments of Islamic architecture and the only well-preserved palace from the medieval Islamic world. Additionally, the palace contains notable examples of Spanish Renaissance architecture. The building of the complex was begun in 1238 CE by Muhammad I Ibn al-Ahmar, the first Nasrid ruler and founder of the Emirate of Granada, the last Muslim state of al-Andalus. It was built on Sabika hill, an outcrop of the Sierra Nevada which had been the site of earlier fortresses and of the 11th-century palace of Samuel ibn Naghrillah.",
+   "version": "revision 1391548153",
+   "true_claim": {
+    "claim": "The Alhambra is in Granada.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "The Alhambra (, Spanish: [aˈlambɾa]; Arabic: الْحَمْرَاء, romanized: al-ḥamrāʼ ) is a palace and fortress complex located in Granada, Spain."
+   },
+   "false_claim": {
+    "claim": "The Alhambra is in Seville.",
+    "status": "unsupported",
+    "quote": "The Alhambra (, Spanish: [aˈlambɾa]; Arabic: الْحَمْرَاء, romanized: al-ḥamrāʼ ) is a palace and fortress complex located in Granada, Spain.",
+    "reason": "the source contradicts this"
+   }
+  },
+  {
+   "id": 22,
+   "evidence": "Dietrich argued for the former in 2021 based on its striping and Fritsch's expertise. The quagga had disappeared from much of its range by the 1850s. The last population in the wild, in the Orange Free State, was extirpated in the late 1870s. The last known wild quagga died in 1878. The specimen in London died in 1872 and the one in Berlin in 1875. The last captive quagga, a female in Amsterdam's Natura Artis Magistra zoo, lived there from 9 May 1867 until it died on 12 August 1883, but its origin and cause of death are unclear. Its death was not recognised as signifying the extinction of its kind at the time, and the zoo requested another specimen; hunters believed it could still be found \"closer to the interior\" in the Cape Colony.",
+   "version": "revision 1382450473",
+   "true_claim": {
+    "claim": "The last captive quagga died in Amsterdam in 1883.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "The last captive quagga, a female in Amsterdam's Natura Artis Magistra zoo, lived there from 9 May 1867 until it died on 12 August 1883, but its origin and cause of death are unclear."
+   },
+   "false_claim": {
+    "claim": "The last captive quagga died in Amsterdam in 1838.",
+    "status": "unsupported",
+    "quote": "",
+    "reason": "number not in the cited source: 1838"
+   }
+  },
+  {
+   "id": 23,
+   "evidence": "Tardigrades ( ), also known as water bears or moss piglets, are a phylum of eight-legged segmented micro-animals. They were first described by the German zoologist Johann August Ephraim Goeze in 1773, who called them Kleiner Wasserbär 'little water bear'. In 1776, the Italian biologist Lazzaro Spallanzani named them Tardigrada, which means \"slow walkers\". Tardigrades live in diverse regions of Earth's biosphere: mountaintops, the deep sea, tropical rainforests, and the Antarctic. They are among the most resilient animals known, with individual species able to survive severe conditions – such as exposure to extreme temperatures, extreme pressures (both high and low), air deprivation, radiation, dehydration, and starvation – that would quickly kill most other forms of life.",
+   "version": "revision 1390857444",
+   "true_claim": {
+    "claim": "Tardigrades were first described by Johann August Ephraim Goeze.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "Tardigrades ( ), also known as water bears or moss piglets, are a phylum of eight-legged segmented micro-animals. They were first described by the German zoologist Johann August Ephraim Goeze in 1773, who called them Kleiner Wasserbär 'little water bear'."
+   },
+   "false_claim": {
+    "claim": "Tardigrades were first described by Carl Linnaeus.",
+    "status": "unsupported",
+    "quote": "Tardigrades were first described by the German zoologist Johann August Ephraim Goeze in 1773,",
+    "reason": "the source contradicts this"
+   }
+  },
+  {
+   "id": 24,
+   "evidence": "Esperanto (; Esperanto: [espeˈranto]) is the world's most widely spoken constructed auxiliary language. Created by L. L. Zamenhof in 1887 as 'the International Language' (la Lingvo Internacia), it is intended to be a universal second language for international communication. Esperanto culture is grounded in the idea that people can interact on an equal footing across language barriers, without linguistic hierarchies, and with respect for linguistic and cultural diversity. Zamenhof described the language in Dr. Esperanto's International Language (known as Unua Libro, the 'first book'), which he published under the pseudonym Doktoro Esperanto ('the hopeful doctor'). As the Unua Libro only referred to the language as la lingvo internacia ('the international language'), speakers quickly abbreviated Zamenhof's pseudonym to refer to the language itself as Esperanto.",
+   "version": "revision 1392262176",
+   "true_claim": {
+    "claim": "Esperanto was created by L. L. Zamenhof.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "Created by L. L. Zamenhof in 1887 as 'the International Language' (la Lingvo Internacia), it is intended to be a universal second language for international communication."
+   },
+   "false_claim": {
+    "claim": "Esperanto was created by Johann Martin Schleyer.",
+    "status": "unsupported",
+    "quote": "Created by L. L. Zamenhof in 1887 as 'the International Language' (la Lingvo Internacia), it is intended to be a universal second language for international communication.",
+    "reason": "the source contradicts this"
+   }
+  },
+  {
+   "id": 25,
+   "evidence": "The Dewey Decimal Classification (DDC;  DOO-ee,  DYOO-ee), colloquially known as the Dewey Decimal System, is a proprietary library classification system which organizes books based on discipline and subject. It was first published in the United States by Melvil Dewey in 1876. Originally described in a 44-page pamphlet, it has been expanded to multiple volumes and revised through 23 major editions, the latest printed in 2011. It is also available in an abridged version suitable for smaller libraries. OCLC, a non-profit cooperative that serves libraries, currently maintains the system and licenses online access to WebDewey, a continuously updated version for catalogers. The decimal number classification made use of the concepts of relative location and relative index.",
+   "version": "revision 1390814780",
+   "true_claim": {
+    "claim": "The Dewey Decimal Classification was first published in 1876.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "It was first published in the United States by Melvil Dewey in 1876."
+   },
+   "false_claim": {
+    "claim": "The Dewey Decimal Classification was first published in 1867.",
+    "status": "unsupported",
+    "quote": "",
+    "reason": "number not in the cited source: 1867"
+   }
+  },
+  {
+   "id": 26,
+   "evidence": "The Carrington Event was the most intense geomagnetic storm in recorded history, peaking on 1–2 September 1859 during solar cycle 10. It created strong auroral displays that were reported globally and caused sparking and even fires in telegraph stations. The geomagnetic storm was most likely the result of a coronal mass ejection (CME) from the Sun colliding with Earth's magnetosphere. The geomagnetic storm was associated with a very bright solar flare on 1 September 1859. It was observed and recorded independently by British astronomers Richard Carrington and Richard Hodgson—the first records of a solar flare. A geomagnetic storm of this magnitude occurring today has the potential to cause widespread electrical disruptions and blackouts as well as damage to the electrical power grid and satellites.",
+   "version": "revision 1389407487",
+   "true_claim": {
+    "claim": "The Carrington Event occurred in 1859.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "The Carrington Event was the most intense geomagnetic storm in recorded history, peaking on 1–2 September 1859 during solar cycle 10."
+   },
+   "false_claim": {
+    "claim": "The Carrington Event occurred in 1895.",
+    "status": "unsupported",
+    "quote": "",
+    "reason": "number not in the cited source: 1895"
+   }
+  },
+  {
+   "id": 27,
+   "evidence": "The Tunguska event was a large explosion that occurred on the morning of 30 June [O.S. 17 June] 1908, at around 7:14 KRAT (0:14 UT) in Central Siberia, then part of the Russian Empire. The cataclysm occurred in a remote and sparsely populated region of the taiga, near the Podkamennaya Tunguska River after which it is named. The shock wave knocked several witnesses to the ground, killed at least three people as well as numerous animals, and shattered windows within a 200 km (120 mi) radius. The blast was recorded by various Russian and German seismological stations with a magnitude close to 5 on the Richter scale, while atmospheric waves generated by the shock wave were detected worldwide.",
+   "version": "revision 1392411610",
+   "true_claim": {
+    "claim": "The Tunguska event occurred in 1908.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "The Tunguska event was a large explosion that occurred on the morning of 30 June [O.S. 17 June] 1908, at around 7:14 KRAT (0:14 UT) in Central Siberia, then part of the Russian Empire."
+   },
+   "false_claim": {
+    "claim": "The Tunguska event occurred in 1980.",
+    "status": "unsupported",
+    "quote": "",
+    "reason": "number not in the cited source: 1980"
+   }
+  },
+  {
+   "id": 28,
+   "evidence": "Professor A. J. Beattie of Edinburgh published his doubts in the later 1950s. Saul Levin of the State University of New York considered that Linear B was partly Greek but with an earlier substrate, in his 1964 book The Linear B controversy reexamined. Nevertheless, starting from the mid-50s onward the Ventris discovery came to be viewed favourably by scholars, such as professors Carl Blegen and Sterling Dow, which along with Ventris's 1954 article, resulted in the discovery's wide acceptance. Linear B was added to the Unicode Standard in April 2003 with the release of version 4.0. The Linear B Syllabary block is U+10000–U+1007F. The Linear B Ideograms block is U+10080–U+100FF.",
+   "version": "revision 1381263317",
+   "true_claim": {
+    "claim": "Linear B was deciphered by Michael Ventris.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "Starting from the mid-50s onward the Ventris discovery came to be viewed favourably by scholars, such as professors Carl Blegen and Sterling Dow, which along with Ventris's 1954 article, resulted in the discovery's wide acceptance."
+   },
+   "false_claim": {
+    "claim": "Linear B was deciphered by Jean-François Champollion.",
+    "status": "unsupported",
+    "quote": "Professor A. J. Beattie of Edinburgh published his doubts in the later 1950s. Saul Levin of the State University of New York considered that Linear B was partly Greek but with an earlier substrate, in his 1964 book The Linear B controversy reexamined. Nevertheless, starting from the mid-50s onward the Ventris discovery came to be viewed favourably by scholars, such as professors Carl Blegen and Sterling Dow, which along with Ventris's 1954 article, resulted in the discovery's wide acceptance.",
+    "reason": "the source does not state this"
+   }
+  },
+  {
+   "id": 29,
+   "evidence": "The okapi (Okapia johnstoni; ), also known as forest giraffe and zebra giraffe, is an artiodactyl mammal that is endemic to the northeast Democratic Republic of the Congo. It is a monotypic taxon in the genus Okapia. Although it has striped markings reminiscent of zebras, it is most closely related to the giraffe. The okapi and the giraffe are the only living members of the family Giraffidae. The okapi stands about 1.5 m (4 ft 11 in) tall at the shoulder and has a typical body length around 2.5 m (8 ft 2 in). Its weight ranges from 200 to 350 kg (440 to 770 lb). It has a long neck, and large, flexible ears.",
+   "version": "revision 1389119103",
+   "true_claim": {
+    "claim": "The okapi is endemic to the Democratic Republic of the Congo.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "The okapi (Okapia johnstoni; ), also known as forest giraffe and zebra giraffe, is an artiodactyl mammal that is endemic to the northeast Democratic Republic of the Congo."
+   },
+   "false_claim": {
+    "claim": "The okapi is endemic to Tanzania.",
+    "status": "unsupported",
+    "quote": "The okapi (Okapia johnstoni; ), also known as forest giraffe and zebra giraffe, is an artiodactyl mammal that is endemic to the northeast Democratic Republic of the Congo.",
+    "reason": "the source contradicts this"
+   }
+  },
+  {
+   "id": 30,
+   "evidence": "The Winchester Mystery House is a mansion in San Jose, California, that was once the personal residence of Sarah Winchester, the widow of firearms magnate William Wirt Winchester. The house became a tourist attraction nine months after her death in 1922. The Victorian and Gothic-style mansion is renowned for its size and its architectural curiosities and for the numerous myths and legends surrounding the structure and its former owner. Sarah Winchester was born in 1839 in New Haven, Connecticut. She was called Sallie by people closest to her, after her paternal grandmother. She married William Wirt Winchester in 1862. In 1866, Winchester gave birth to a girl named Annie Pardee Winchester.",
+   "version": "revision 1391726284",
+   "true_claim": {
+    "claim": "The Winchester Mystery House is in San Jose.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "The Winchester Mystery House is a mansion in San Jose, California,"
+   },
+   "false_claim": {
+    "claim": "The Winchester Mystery House is in Sacramento.",
+    "status": "unsupported",
+    "quote": "The Winchester Mystery House is a mansion in San Jose, California,",
+    "reason": "the source contradicts this"
+   }
+  },
+  {
+   "id": 31,
+   "evidence": "The Bretton Woods Conference, formally known as the United Nations Monetary and Financial Conference, was the gathering of 730 delegates from all 44 allied nations at the Mount Washington Hotel, in Bretton Woods, New Hampshire, United States, to regulate what would be the international monetary and financial order after the conclusion of World War II. The conference was held from July 1 to 22, 1944. Agreements were signed that, after legislative ratification by member governments, established the International Bank for Reconstruction and Development (IBRD, later part of the World Bank Group) and the International Monetary Fund (IMF). This led to what was called the Bretton Woods system for international commercial and financial relations.",
+   "version": "revision 1392309730",
+   "true_claim": {
+    "claim": "The Bretton Woods Conference was held in New Hampshire.",
+    "status": "unsupported",
+    "reason": "the checker could not point to a real quotation",
+    "quote": ""
+   },
+   "false_claim": {
+    "claim": "The Bretton Woods Conference was held in Vermont.",
+    "status": "unsupported",
+    "quote": "The Bretton Woods Conference, formally known as the United Nations Monetary and Financial Conference, was the gathering of 730 delegates from all 44 allied nations at the Mount Washington Hotel, in Bretton Woods, New Hampshire, United States,",
+    "reason": "the source contradicts this"
+   }
+  },
+  {
+   "id": 32,
+   "evidence": "On November 28, 1967, Bell and Hewish, using a fast strip chart recorder, resolved the signals as a series of pulses, evenly spaced every 1.337 seconds. No astronomical object of this nature had ever been observed before. On December 21, Bell discovered a second pulsar, quashing speculation that these might be signals beamed at Earth from an extraterrestrial intelligence. When observations with another telescope confirmed the emission, it eliminated any sort of instrumental effects. At this point, Bell said of herself and Hewish that \"we did not really believe that we had picked up signals from another civilization, but obviously the idea had crossed our minds and we had no proof that it was an entirely natural radio emission.",
+   "version": "revision 1392957389",
+   "true_claim": {
+    "claim": "Jocelyn Bell Burnell first observed signals from a pulsar.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "On November 28, 1967, Bell and Hewish, using a fast strip chart recorder, resolved the signals as a series of pulses, evenly spaced every 1.337 seconds. No astronomical object of this nature had ever been observed before."
+   },
+   "false_claim": {
+    "claim": "Vera Rubin first observed signals from a pulsar.",
+    "status": "unsupported",
+    "quote": "Vera Rubin first observed signals from a pulsar.",
+    "reason": "the source does not state this"
+   }
+  },
+  {
+   "id": 33,
+   "evidence": "UNESCO declared Baikal a World Heritage Site in 1996. Lake Baikal is in a rift valley, created by the Baikal Rift Zone, where the Earth's crust is slowly pulling apart. At 636 km (395 mi) long and 79 km (49 mi) wide, Lake Baikal has the largest surface area of any freshwater lake in Asia, at 31,722 km2 (12,248 sq mi), and is the deepest lake in the world at 1,642 metres (5,387 feet; 898 fathoms). The surface of the lake is 455.5 m (1,494 ft) above sea level, while the bottom of the lake is 1,186.5 m (3,893 ft; 648.8 fathoms) below sea level, and below this lies some 7 km (4.3 mi) of sediment, placing the rift floor some 8–11 km (5.0–6.8 mi) below the surface, the deepest continental rift on Earth.",
+   "version": "revision 1390521561",
+   "true_claim": {
+    "claim": "Lake Baikal has a maximum depth of 1,642 metres.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "The deepest lake in the world at 1,642 metres (5,387 feet; 898 fathoms)."
+   },
+   "false_claim": {
+    "claim": "Lake Baikal has a maximum depth of 1,246 metres.",
+    "status": "unsupported",
+    "quote": "",
+    "reason": "number not in the cited source: 1246"
+   }
+  },
+  {
+   "id": 34,
+   "evidence": "Glenn Seaborg, the discoverer of plutonium, presented it to her in the home of Max Perutz in Cambridge on 23 October 1966. After her death in 1968, Meitner received many naming honours. In 1997, element 109 was named meitnerium. She is the first and so far the only non-mythological woman thus exclusively honoured (since curium was named after both Marie and Pierre Curie). Additional naming honours are the Hahn–Meitner-Institut in Berlin, craters on the Moon and Venus, and the main-belt asteroid 6999 Meitner. In 2000, the European Physical Society established the biennial Lise Meitner Prize for excellent research in nuclear science. In 2006 the \"Gothenburg Lise Meitner Award\" was established by the University of Gothenburg and Chalmers University of Technology in Sweden; it is awarded annually to a scientist who has made a breakthrough in physics.",
+   "version": "revision 1383457726",
+   "true_claim": {
+    "claim": "The element meitnerium is named after Lise Meitner.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "In 1997, element 109 was named meitnerium."
+   },
+   "false_claim": {
+    "claim": "The element dubnium is named after Lise Meitner.",
+    "status": "unsupported",
+    "quote": "In 1997, element 109 was named meitnerium.",
+    "reason": "the source does not state this"
+   }
+  },
+  {
+   "id": 35,
+   "evidence": "The Apgar score is a quick way for health professionals to evaluate the health of all newborns at one and five minutes after birth and in response to resuscitation. It was originally developed in 1952 by an anesthesiologist at Columbia University, Virginia Apgar, to address the need for a standardized way to evaluate infants shortly after birth. Today, the categories developed by Apgar used to assess the health of a newborn remain largely the same as in 1952, though the way they are implemented and used has evolved over the years. The score is determined through the evaluation of the newborn in five criteria: appearance, pulse, grimace, activity (tone), and respiration.",
+   "version": "revision 1386813051",
+   "true_claim": {
+    "claim": "The Apgar score was developed by Virginia Apgar.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "It was originally developed in 1952 by an anesthesiologist at Columbia University, Virginia Apgar, to address the need for a standardized way to evaluate infants shortly after birth."
+   },
+   "false_claim": {
+    "claim": "The Apgar score was developed by Helen Taussig.",
+    "status": "unsupported",
+    "quote": "The Apgar score was developed in 1952 by an anesthesiologist at Columbia University, Virginia Apgar, to address the need for a standardized way to evaluate infants shortly after birth.",
+    "reason": "the source contradicts this"
+   }
+  },
+  {
+   "id": 36,
+   "evidence": "In 2007, Rosetta made a Mars gravity assist (flyby). The spacecraft also performed two asteroid flybys: of 2867 Šteins in September 2008 and of 21 Lutetia in July 2010. Rosetta reached Comet Churyumov–Gerasimenko in May 2014. It performed a series of manoeuvres to enter orbit between then and 6 August 2014, when it became the first spacecraft to orbit a comet. Rosetta's Philae lander successfully made the first soft landing on a comet nucleus when it touched down on Comet Churyumov–Gerasimenko on 12 November 2014. The Rosetta mission achieved many historic firsts. On its way to comet 67P, Rosetta passed through the main asteroid belt, and made the first European close encounter with several of these primitive objects.",
+   "version": "revision 1387228021",
+   "true_claim": {
+    "claim": "Rosetta orbited the comet 67P/Churyumov–Gerasimenko.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "Rosetta reached Comet Churyumov–Gerasimenko in May 2014. It performed a series of manoeuvres to enter orbit between then and 6 August 2014, when it became the first spacecraft to orbit a comet."
+   },
+   "false_claim": {
+    "claim": "Rosetta orbited Halley's Comet.",
+    "status": "unsupported",
+    "quote": "Rosetta reached Comet Churyumov–Gerasimenko in May 2014. It performed a series of manoeuvres to enter orbit between then and 6 August 2014, when it became the first spacecraft to orbit a comet.",
+    "reason": "the source does not state this"
+   }
+  },
+  {
+   "id": 37,
+   "evidence": "Maryam Mirzakhani (Persian: مریم میرزاخانی, pronounced [mæɾˈjæm miːɾzɑːxɑːˈniː]; 12 May 1977 – 14 July 2017) was an Iranian mathematician and a professor of mathematics at Stanford University. Her research focused on hyperbolic geometry, dynamical systems, complex analysis, and topology. In 2014, she was awarded the Fields Medal for her work in \"the dynamics and geometry of Riemann surfaces and their moduli spaces\", becoming the first woman and the first Iranian citizen to win the prize. Along with the Fields Medal, her work earned numerous honors, including the Blumenthal Award, the Satter Prize, and the Clay Research Award. Born and raised in Tehran, Iran, Mirzakhani studied mathematics at Sharif University of Technology, graduating in 1999 before earning her doctorate from Harvard University in 2004 under the supervision of Curtis T.",
+   "version": "revision 1389588795",
+   "true_claim": {
+    "claim": "Maryam Mirzakhani was the first woman to win the Fields Medal.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "In 2014, she was awarded the Fields Medal for her work in \"the dynamics and geometry of Riemann surfaces and their moduli spaces\", becoming the first woman and the first Iranian citizen to win the prize."
+   },
+   "false_claim": {
+    "claim": "Karen Uhlenbeck was the first woman to win the Fields Medal.",
+    "status": "unsupported",
+    "quote": "In 2014, she was awarded the Fields Medal for her work in \"the dynamics and geometry of Riemann surfaces and their moduli spaces\", becoming the first woman and the first Iranian citizen to win the prize.",
+    "reason": "the source contradicts this"
+   }
+  },
+  {
+   "id": 38,
+   "evidence": "The Antikythera mechanism ( AN-tik-ih-THEER-ə, US also  AN-ty-kih-) is an ancient Greek hand-powered orrery (model of the Solar System) built in the 2nd century BC and discovered in 1901. It is the oldest known example of an analogue computer. It could be used to predict astronomical positions and eclipses decades in advance. It could also be used to track the four-year cycle of athletic games similar to an olympiad, the cycle of the ancient Olympic Games. The artefact was among wreckage retrieved from a shipwreck off the coast of the Greek island Antikythera in 1901. In 1902, during a visit to the National Archaeological Museum in Athens, it was noticed by Greek politician Spyridon Stais as containing a gear, prompting the first study of the fragment by his cousin, Valerios Stais, the museum director.",
+   "version": "revision 1391705509",
+   "true_claim": {
+    "claim": "The Antikythera mechanism was found off the island of Antikythera.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "It could also be used to track the four-year cycle of athletic games similar to an olympiad, the cycle of the ancient Olympic Games. The artefact was among wreckage retrieved from a shipwreck off the coast of the Greek island Antikythera in 1901."
+   },
+   "false_claim": {
+    "claim": "The Antikythera mechanism was found off the island of Rhodes.",
+    "status": "unsupported",
+    "quote": "It could also be used to track the four-year cycle of athletic games similar to an olympiad, the cycle of the ancient Olympic Games. The artefact was among wreckage retrieved from a shipwreck off the coast of the Greek island Antikythera in 1901.",
+    "reason": "the source contradicts this"
+   }
+  },
+  {
+   "id": 39,
+   "evidence": "Voyager 1 is a space probe launched by NASA on September 5, 1977, as part of the Voyager program, to study the outer Solar System and the interstellar space beyond the Sun's heliosphere. At a distance of 173.02 AU (25.9 billion km; 16.1 billion mi) as of November 2026, it is the most distant human-made object from Earth. It was launched 16 days after its twin, Voyager 2. It communicates through the NASA Deep Space Network (DSN) to receive routine commands and to transmit data to Earth. Real-time distance and velocity data are provided by NASA and JPL. The probe made flybys of Jupiter, Saturn, and Saturn's largest moon, Titan.",
+   "version": "revision 1392842247",
+   "true_claim": {
+    "claim": "Voyager 1 was launched in 1977.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "Voyager 1 is a space probe launched by NASA on September 5, 1977, as part of the Voyager program, to study the outer Solar System and the interstellar space beyond the Sun's heliosphere."
+   },
+   "false_claim": {
+    "claim": "Voyager 1 was launched in 1979.",
+    "status": "unsupported",
+    "quote": "",
+    "reason": "number not in the cited source: 1979"
+   }
+  },
+  {
+   "id": 40,
+   "evidence": "Treemonisha (1911) is an opera by American ragtime composer Scott Joplin. It is sometimes referred to as a \"ragtime opera\", though Joplin did not refer to it as such and it encompasses a wide range of musical styles. The music of Treemonisha includes an overture and prelude, along with various recitatives, choruses, small ensemble pieces, a ballet, and a few arias. The opera was largely unknown before its first complete performance in 1972. Joplin was posthumously awarded the Pulitzer Prize for music in 1976 for Treemonisha. The performance was called a \"semimiracle\" by music historian Gilbert Chase, who said Treemonisha \"bestowed its creative vitality and moral message upon many thousands of delighted listeners and viewers\" when it was recreated.",
+   "version": "revision 1391930812",
+   "true_claim": {
+    "claim": "Treemonisha was composed by Scott Joplin.",
+    "status": "supported",
+    "reason": "quotation found in the cited source",
+    "quote": "Treemonisha (1911) is an opera by American ragtime composer Scott Joplin."
+   },
+   "false_claim": {
+    "claim": "Treemonisha was composed by George Gershwin.",
+    "status": "unsupported",
+    "quote": "Treemonisha (1911) is an opera by American ragtime composer Scott Joplin.",
+    "reason": "the source contradicts this"
+   }
+  }
+ ]
+}
